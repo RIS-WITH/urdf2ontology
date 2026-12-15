@@ -15,9 +15,9 @@ if __name__ == '__main__':
     
     # DEFINES PATHS
     SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-    EVAL_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, "..", "new_evaluation"))
-    ONTOLOGY_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, "..", "ontology"))
-    URDF_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, "..", "urdf_models"))
+    EVAL_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, "..", "..", "new_evaluation"))
+    ONTOLOGY_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, "..", "..", "ontology"))
+    URDF_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, "..", "..", "urdf_models"))
         
     rclpy.init()
     ontology_handler = OntologyManipulator()
