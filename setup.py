@@ -13,10 +13,10 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='anonymous',
+    maintainer='LAAS-CNRS',
     maintainer_email='firstname.surname@gmail.com',
     description='TODO: Package description',
-    license='TODO: License declaration',
+    license='BSD-2-Clause',
     extras_require={
         'test': [
             'pytest',
@@ -25,7 +25,8 @@ setup(
     entry_points={
         'console_scripts': [
             'test_script = urdf2ontology.main:main',
-            'ollama_node = urdf2ontology.ollama_node:main'
+            'ollama_node = urdf2ontology.ollama_node:main',
+            'urdf2ontology = urdf2ontology_V2.nodes.urdf2ontology:main'
         ],
     },
 )
