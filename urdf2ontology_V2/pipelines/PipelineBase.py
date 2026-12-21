@@ -3,6 +3,7 @@ from copy import deepcopy
 from urdf2ontology_V2.LLMInterface import LLMInterface
 from urdf2ontology_V2.UrdfTree import URDFTree
 from urdf2ontology_V2.tasks import VotingTask
+from urdf2ontology_V2.AbstractedRobot import AbstractedRobot
 
 class PipelineBase():
     def __init__(self,urdf_tree: URDFTree, keyword: str, ontology_handler, paths):
@@ -11,9 +12,13 @@ class PipelineBase():
         self.ontology_handler = ontology_handler
         self.llm_module = LLMInterface("gpt-oss:20b", 0.7) #"gpt-oss:20b", "qwen3:14b" (reasoning), "llama3.1:8b-instruct-q8_0" mistral-nemo:12b (non-reasoning)
         self.paths = paths
+        self.abstracted_robot = AbstractedRobot(urdf_tree)
 
     def run_task(self, task: VotingTask.VotingTask, inputs: list, batch_size: int = 10000, verbose: bool = False):
-        candidates = deepcopy(inputs)
+        if isinstance(inputs, dict):
+            candidates = list(deepcopy(inputs).items())
+        else:
+            candidates = deepcopy(inputs)
 
         task_name = task.__class__.__name__
         keyword = task.keyword
@@ -34,14 +39,16 @@ class PipelineBase():
             for batch_index, batch in enumerate(batches):
                 print(f"\033[32m--- Processing Batch {batch_index + 1}/{nb_batches} (Batch Size: {len(batch)}) ---\033[0m")
                 user_input = task.user_prompt(batch)
-                json_answer = self.llm_module.call(task.system_prompt(), user_input, f"{self.keyword}_{task_name}_run_{i}_batch_{batch_index}", True)
 
-                if json_answer is not None:
-                    if verbose:
-                        print(json_answer)
-                    task.add_votes(json_answer)
+                for attempt in range(1, 4):
+                    json_answer = self.llm_module.call(task.system_prompt(), user_input, f"{self.keyword}_{task_name}_run_{i}_batch_{batch_index}", True)
+
+                    if json_answer is not None:
+                        task.add_votes(json_answer)
+                        break
+                    print(f"[WARNING] Invalid JSON; attempt {attempt}/3")
                 else:
-                    raise ValueError(f"Invalid JSON response for run {i + 1}, batch {batch_index + 1}")
+                    raise ValueError(f"Invalid JSON for run {i + 1}, batch {batch_index + 1}")
 
             task.update_votes(candidates)
             task.update_candidates(candidates)
