@@ -3,6 +3,7 @@ from copy import deepcopy
 from urdf2ontology_V2.LLMInterface import LLMInterface
 from urdf2ontology_V2.UrdfTree import URDFTree
 from urdf2ontology_V2.tasks import VotingTask
+from urdf2ontology_V2.tasks.ClassificationTask import ClassificationTask
 from urdf2ontology_V2.AbstractedRobot import AbstractedRobot
 
 class PipelineBase():
@@ -54,7 +55,69 @@ class PipelineBase():
             task.update_candidates(candidates)
 
             print(f"Candidates remaining after run {i+1}: {len(candidates)}")
-            if verbose:
+            if verbose and hasattr(task, "vote_counter"):
                 print(f"Current votes: {task.vote_counter}")
 
         return task.get_results()
+
+    def run_classification_task(self, task: ClassificationTask, inputs: dict, batch_size: int = 10000, verbose: bool = False):
+        """
+        Refine each target from its initial class through direct subclasses.
+
+        Inputs map target IDs to task-specific data. Return a mapping
+        from each ID to its most specific majority-supported ontology class.
+        """
+        if not isinstance(inputs, dict):
+            raise TypeError("Classification inputs must map target IDs to task data")
+        if task.nb_runs < 1:
+            raise ValueError("Classification requires at least one voting run")
+        if batch_size < 1:
+            raise ValueError("batch_size must be positive")
+
+        root = task.initial_concept
+        states = {target: root for target in inputs}
+        visited = {target: {root} for target in inputs}
+        groups = {root: dict(inputs)} if inputs else {}
+        if verbose:
+            print(f"[INFO] Starting classification at '{root}' for {len(inputs)} target(s).")
+
+        depth = 0
+        while groups:
+            if verbose:
+                print(f"[INFO] Classification depth {depth}: {len(groups)} parent group(s).")
+            next_groups = {}
+            for parent, items in groups.items():
+                children = sorted({
+                    concept for concept in (self.ontology_handler.classes.getDown(parent, 1) or [])
+                    if concept != parent
+                })
+                if verbose:
+                    print(f"[INFO] Parent '{parent}': targets {list(items)}; subclasses {children}.")
+                if not children:
+                    if verbose:
+                        print(f"[INFO] No subclasses for '{parent}'; targets remain at this class.")
+                    continue
+                task.refine_task(parent, [parent] + children)
+                results = self.run_task(task, items, batch_size=batch_size, verbose=verbose)
+                if set(results) != set(items):
+                    raise ValueError(f"Classification results do not match targets under '{parent}'")
+                for target, concept in results.items():
+                    if concept == parent:
+                        if verbose:
+                            print(f"[INFO] Target '{target}' remains at '{parent}'.")
+                        continue
+                    if concept not in children:
+                        raise ValueError(f"Invalid subclass '{concept}' for '{parent}'")
+                    if concept in visited[target]:
+                        raise ValueError(f"Ontology cycle detected at '{concept}' for '{target}'")
+                    if verbose:
+                        print(f"[INFO] Target '{target}': '{parent}' -> '{concept}'.")
+                    states[target] = concept
+                    visited[target].add(concept)
+                    next_groups.setdefault(concept, {})[target] = items[target]
+            groups = next_groups
+            depth += 1
+
+        if verbose:
+            print(f"[INFO] Classification complete: {states}")
+        return states

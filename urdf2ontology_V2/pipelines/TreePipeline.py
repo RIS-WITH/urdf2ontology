@@ -4,6 +4,7 @@ from ontopy import OntologyManipulator
 from urdf2ontology_V2.pipelines.PipelineBase import PipelineBase
 from urdf2ontology_V2.tasks.ComponentLinkIdentificationTask import ComponentLinkIdentificationTask
 from urdf2ontology_V2.tasks.MountingPointDetectionTask import MountingPointDetectionTask
+from urdf2ontology_V2.tasks.ComponentLinkClassificationTask import ComponentLinkClassificationTask
 
 class TreePipeline(PipelineBase):
     def __init__(self, urdf_tree: URDFTree, ontology_handler: OntologyManipulator, keyword: str):
@@ -23,6 +24,8 @@ class TreePipeline(PipelineBase):
         self._run_identification_task(leaf_links)
 
         self._run_attachement_root_task()
+
+        self._run_link_classification_task()
 
     def _run_identification_task(self, links):
         print(f"<==== 1. IDENTIFICATION TASK ====>")
@@ -50,3 +53,14 @@ class TreePipeline(PipelineBase):
 
         self.abstracted_robot.add_attachement_points(run_results)
 
+    def _run_link_classification_task(self):
+        print(f"<==== 3. LINK CLASSIFICATION TASK ====>")
+        classification_task = ComponentLinkClassificationTask(nb_runs=3, keyword=self.keyword)
+
+        chains = self.abstracted_robot.get_kinematic_chains()
+
+        run_results = self.run_classification_task(classification_task, chains, batch_size=5, verbose=True)
+        #run_results = {'eye_left_link': 'VisualSensor', 'base_front_laser_link': 'RangingSensor', 'base_imu_link': 'IMU', 'eye_right_link': 'VisualSensor', 'base_rear_laser_link': 'RangingSensor', 'head_front_camera_color_eye_frame': 'MonocularCamera', 'virtual_base_laser_link': 'RangingSensor', 'base_antenna_left_link': 'Sensor', 'base_antenna_right_link': 'Sensor'}
+
+        print(f"\033[34mResults for {self.keyword} link classification task:\033[0m")
+        print(run_results)
