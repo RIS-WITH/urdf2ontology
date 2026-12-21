@@ -26,7 +26,7 @@ class LLMInterface():
             system=system_prompt,
             prompt=user_prompt,
             options={"temperature": self.temperature},
-            keep_alive=1
+            keep_alive=60
         )
         self._extract_metrics(response, task_name, system_prompt, user_prompt)
         if json_output:
