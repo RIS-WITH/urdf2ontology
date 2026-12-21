@@ -22,12 +22,13 @@ class TreePipeline(PipelineBase):
         self._run_identification_task(leaf_links)
 
     def _run_identification_task(self, links):
+        print(f"<==== 1. IDENTIFICATION TASK ====>")
+
         identification_task = ComponentLinkIdentificationTask(nb_runs=5, keyword=self.keyword)
         run_results = self.run_task(identification_task, links, batch_size=20, verbose=True)
+        #run_results = ['eye_left_link', 'base_front_laser_link', 'base_imu_link', 'eye_right_link', 'base_rear_laser_link', 'head_front_camera_color_eye_frame', 'virtual_base_laser_link', 'base_antenna_left_link', 'base_antenna_right_link']
 
         print(f"\033[34mResults for {self.keyword} identification task:\033[0m")
         print(run_results)
 
-        #print(identification_task.system_prompt())
-        #print(identification_task.user_prompt(links))
-        
+        self.abstracted_robot.add_components(run_results)
