@@ -19,6 +19,19 @@ class AbstractedRobot:
             self.components[component_id] = RobotComponent(id=component_id)
             self.components[component_id].kinematic_chain = self.urdf_tree.get_chain_from_leaf(component_id)
 
+    def add_attachement_points(self, attachment_points_dict):
+        for component_id, attachment_point in attachment_points_dict.items():
+            if component_id in self.components:
+                # trim the comopnent's kinematic chain from the attachment point to the leaf link
+                if attachment_point in self.components[component_id].kinematic_chain:
+                    index = self.components[component_id].kinematic_chain.index(attachment_point)
+                    index += 2  # +2 to exclude the attachment point and the related joint in the chain
+                    self.components[component_id].kinematic_chain = self.components[component_id].kinematic_chain[index:]
+                else:
+                    print(f"[WARNING] Attachment point {attachment_point} not found in component {component_id}'s kinematic chain.")
+            else:
+                print(f"[WARNING] Component {component_id} not found in abstracted robot. Cannot add attachment point.")
+
     def get_kinematic_chains(self, component_ids: List[str] = None) -> dict:
         if component_ids is None:
             component_ids = self.components.keys()

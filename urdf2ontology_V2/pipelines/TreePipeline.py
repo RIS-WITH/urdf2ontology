@@ -48,3 +48,5 @@ class TreePipeline(PipelineBase):
         print(f"\033[34mResults for {self.keyword} mounting point detection task:\033[0m")
         print(run_results)
 
+        self.abstracted_robot.add_attachement_points(run_results)
+
