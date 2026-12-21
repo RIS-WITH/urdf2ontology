@@ -3,6 +3,7 @@ from ontopy import OntologyManipulator
 
 from urdf2ontology_V2.pipelines.PipelineBase import PipelineBase
 from urdf2ontology_V2.tasks.ComponentLinkIdentificationTask import ComponentLinkIdentificationTask
+from urdf2ontology_V2.tasks.MountingPointDetectionTask import MountingPointDetectionTask
 
 class TreePipeline(PipelineBase):
     def __init__(self, urdf_tree: URDFTree, ontology_handler: OntologyManipulator, keyword: str):
@@ -21,6 +22,8 @@ class TreePipeline(PipelineBase):
 
         self._run_identification_task(leaf_links)
 
+        self._run_attachement_root_task()
+
     def _run_identification_task(self, links):
         print(f"<==== 1. IDENTIFICATION TASK ====>")
 
@@ -32,3 +35,16 @@ class TreePipeline(PipelineBase):
         print(run_results)
 
         self.abstracted_robot.add_components(run_results)
+
+    def _run_attachement_root_task(self):
+        print(f"<==== 2. ATTACHMENT ROOT DETECTION TASK ====>")
+        mounting_point_task = MountingPointDetectionTask(nb_runs=5, keyword=self.keyword)
+
+        chains = self.abstracted_robot.get_kinematic_chains()
+
+        run_results = self.run_task(mounting_point_task, chains, batch_size=5, verbose=True)
+        #run_results = {'base_imu_link': 'base_link', 'head_front_camera_color_eye_frame': 'head_2_link', 'base_antenna_right_link': 'base_link', 'base_antenna_left_link': 'base_link', 'base_rear_laser_link': 'base_link', 'eye_left_link': 'sellion_link', 'virtual_base_laser_link': 'base_link', 'eye_right_link': 'sellion_link', 'base_front_laser_link': 'base_link'}
+        
+        print(f"\033[34mResults for {self.keyword} mounting point detection task:\033[0m")
+        print(run_results)
+

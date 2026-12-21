@@ -55,6 +55,17 @@ class URDFTree:
         """Get all leaf links"""
         return self.leaf_links
 
+    def get_chain_from_leaf(self, leaf_name: str, include_joints: bool = True) -> List[str]:
+        """Get the kinematic chain from the root to a given leaf link"""
+        chain = []
+        current_link = self.get_link(leaf_name)
+        while current_link:
+            chain.append(current_link.name)
+            if include_joints and current_link.joint_name and current_link.joint_to_parent_type:
+                chain.append(current_link.joint_name + ":" + current_link.joint_to_parent_type)
+            current_link = current_link.parent
+        return list(reversed(chain))  # Reverse to get from root to leaf
+
     def _parse_urdf(self):
         """Parse the URDF file and build the tree structure"""
         tree = ET.parse(self.urdf_path)
