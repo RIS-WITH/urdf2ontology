@@ -32,6 +32,13 @@ class AbstractedRobot:
             else:
                 print(f"[WARNING] Component {component_id} not found in abstracted robot. Cannot add attachment point.")
 
+    def add_components_types(self, components_types_dict):
+        for component_id, component_type in components_types_dict.items():
+            if component_id in self.components:
+                self.components[component_id].type = component_type
+            else:
+                print(f"[WARNING] Component {component_id} not found in abstracted robot. Cannot add type.")
+
     def get_kinematic_chains(self, component_ids: List[str] = None) -> dict:
         if component_ids is None:
             component_ids = self.components.keys()

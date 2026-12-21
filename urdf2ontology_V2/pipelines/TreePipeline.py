@@ -22,6 +22,9 @@ class TreePipeline(PipelineBase):
         # TODO intermediat loading option
 
         self._run_identification_task(leaf_links)
+        if(len(self.abstracted_robot.components) == 0):
+            print(f"\033[31mWarning: No {self.keyword} identified for robot '{self.urdf_tree.robot_name}'\033[0m")
+            return
 
         self._run_attachement_root_task()
 
@@ -64,3 +67,5 @@ class TreePipeline(PipelineBase):
 
         print(f"\033[34mResults for {self.keyword} link classification task:\033[0m")
         print(run_results)
+
+        self.abstracted_robot.add_components_types(run_results)
