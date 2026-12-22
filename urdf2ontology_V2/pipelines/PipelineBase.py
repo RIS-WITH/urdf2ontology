@@ -50,7 +50,10 @@ class PipelineBase():
                         break
                     print(f"[WARNING] Invalid JSON; attempt {attempt}/3")
                 else:
-                    raise ValueError(f"Invalid JSON for run {i + 1}, batch {batch_index + 1}")
+                    print(
+                        f"[WARNING] Invalid JSON for run {i + 1}, batch {batch_index + 1} "
+                        "after 3 attempts. Skipping this batch without votes."
+                    )
 
             task.update_votes(candidates)
             task.update_candidates(candidates)

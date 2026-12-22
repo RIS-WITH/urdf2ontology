@@ -5,9 +5,10 @@ from dataclasses import field
 
 class RobotComponent:
     def __init__(self, id: str):
-        self.id = id
+        self.id = id # corresponds to the leaf link name in the URDF tree
         self.kinematic_chain: List[str] = field(default_factory=list)
         self.type = ""
+        self.attachment_point = ""
 
 class AbstractedRobot:
     def __init__(self, urdf_tree: URDFTree):
@@ -19,7 +20,10 @@ class AbstractedRobot:
             self.components[component_id] = RobotComponent(id=component_id)
             self.components[component_id].kinematic_chain = self.urdf_tree.get_chain_from_leaf(component_id)
 
-    def add_attachement_points(self, attachment_points_dict):
+    def get_components(self):
+        return self.components
+
+    def add_attachment_points(self, attachment_points_dict):
         for component_id, attachment_point in attachment_points_dict.items():
             if component_id in self.components:
                 # trim the comopnent's kinematic chain from the attachment point to the leaf link
@@ -27,6 +31,7 @@ class AbstractedRobot:
                     index = self.components[component_id].kinematic_chain.index(attachment_point)
                     index += 2  # +2 to exclude the attachment point and the related joint in the chain
                     self.components[component_id].kinematic_chain = self.components[component_id].kinematic_chain[index:]
+                    self.components[component_id].attachment_point = attachment_point
                 else:
                     print(f"[WARNING] Attachment point {attachment_point} not found in component {component_id}'s kinematic chain.")
             else:

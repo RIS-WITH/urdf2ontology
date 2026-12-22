@@ -27,8 +27,8 @@ class TreePipeline(PipelineBase):
             return
 
         self._run_attachement_root_task()
-
         self._run_link_classification_task()
+        self._run_link_grouping_task()
 
     def _run_identification_task(self, links):
         print(f"<==== 1. IDENTIFICATION TASK ====>")
@@ -69,3 +69,14 @@ class TreePipeline(PipelineBase):
         print(run_results)
 
         self.abstracted_robot.add_components_types(run_results)
+
+    def _run_link_grouping_task(self):
+        print(f"<==== 4. LINK GROUPING TASK ====>")
+        grouping_task = ComponentLinkGroupingTask(nb_runs=5, keyword=self.keyword)
+
+        components = self.abstracted_robot.get_components()
+
+        run_results = self.run_task(grouping_task, components, batch_size=20, verbose=True)
+
+        print(f"\033[34mResults for {self.keyword} link grouping task:\033[0m")
+        print(run_results)

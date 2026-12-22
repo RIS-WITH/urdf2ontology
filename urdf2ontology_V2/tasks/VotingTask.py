@@ -21,7 +21,7 @@ class VotingTask(ABC):
         pass
 
     @abstractmethod
-    def init_votes(self):
+    def init_votes(self, data: Any):
         """
         Initialize the votes list for this task.
         """
