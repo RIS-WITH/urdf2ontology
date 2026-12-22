@@ -1,4 +1,9 @@
 from copy import deepcopy
+import json
+import os
+from pathlib import Path
+import tempfile
+from typing import Any, Callable, Optional
 
 from urdf2ontology_V2.LLMInterface import LLMInterface
 from urdf2ontology_V2.UrdfTree import URDFTree
@@ -11,9 +16,33 @@ class PipelineBase():
         self.urdf_tree = urdf_tree
         self.keyword = keyword
         self.ontology_handler = ontology_handler
-        self.llm_module = LLMInterface("gpt-oss:20b", 0.7) #"gpt-oss:20b", "qwen3:14b" (reasoning), "llama3.1:8b-instruct-q8_0" mistral-nemo:12b (non-reasoning)
+        self._llm_module = None
         self.paths = paths
         self.abstracted_robot = AbstractedRobot(urdf_tree)
+
+    @property
+    def llm_module(self):
+        if self._llm_module is None:
+            self._llm_module = LLMInterface("gpt-oss:20b", 0.7)
+        return self._llm_module
+
+    @llm_module.setter
+    def llm_module(self, value):
+        self._llm_module = value
+
+    def run_or_load_task_result(
+        self, stage: str, inputs: Any, execute: Callable[[], Any], load: bool,
+        validate: Optional[Callable[[Any], None]] = None,
+    ) -> Any:
+        if load:
+            result = self.load_task_result(stage, inputs)
+        else:
+            result = execute()
+        if validate is not None:
+            validate(result)
+        if not load and self.paths is not None:
+            self.save_task_result(stage, inputs, result)
+        return result
 
     def run_task(self, task: VotingTask.VotingTask, inputs: list, batch_size: int = 10000, verbose: bool = False):
         if isinstance(inputs, dict):
@@ -125,3 +154,60 @@ class PipelineBase():
         if verbose:
             print(f"[INFO] Classification complete: {states}")
         return states
+
+    def _checkpoint_path(self, stage: str) -> Path:
+        if self.paths is None or "evaluation" not in self.paths:
+            raise ValueError("Checkpoints require paths['evaluation']")
+        for name in (self.urdf_tree.robot_name, self.keyword, stage):
+            if (
+                not isinstance(name, str) or not name or name in (".", "..")
+                or "/" in name or "\\" in name
+            ):
+                raise ValueError(f"Invalid checkpoint identifier: {name!r}")
+        return Path(self.paths["evaluation"]) / "checkpoints" / self.urdf_tree.robot_name / self.keyword / f"{stage}.json"
+
+    def save_task_result(self, stage: str, inputs: Any, result: Any) -> None:
+        """Atomically save a JSON-compatible stage result and its inputs."""
+        path = self._checkpoint_path(stage)
+        payload = {
+            "version": 1,
+            "robot": self.urdf_tree.robot_name,
+            "keyword": self.keyword,
+            "stage": stage,
+            "inputs": inputs,
+            "result": result,
+        }
+        content = json.dumps(payload, indent=2, allow_nan=False)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.NamedTemporaryFile(
+            mode="w", encoding="utf-8", dir=path.parent, delete=False
+        ) as temp:
+            temp_path = Path(temp.name)
+            try:
+                temp.write(content + "\n")
+                temp.flush()
+                os.replace(temp_path, path)
+            finally:
+                temp_path.unlink(missing_ok=True)
+        print(f"[INFO] Saved {stage} checkpoint: {path}")
+
+    def load_task_result(self, stage: str, inputs: Any) -> Any:
+        """Load a stage result only if its identity and inputs still match."""
+        path = self._checkpoint_path(stage)
+        with path.open(encoding="utf-8") as file:
+            payload = json.load(file)
+        if not isinstance(payload, dict) or any(
+            payload.get(key) != value
+            for key, value in {
+                "version": 1,
+                "robot": self.urdf_tree.robot_name,
+                "keyword": self.keyword,
+                "stage": stage,
+            }.items()
+        ) or "result" not in payload or "inputs" not in payload:
+            raise ValueError(f"Invalid checkpoint metadata: {path}")
+        normalized_inputs = json.loads(json.dumps(inputs, allow_nan=False))
+        if payload["inputs"] != normalized_inputs:
+            raise ValueError(f"Checkpoint input mismatch for '{stage}': {path}")
+        print(f"[INFO] Loaded {stage} checkpoint: {path}")
+        return payload["result"]

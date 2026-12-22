@@ -13,6 +13,10 @@ paths = {
     "urdf": os.path.join(project_root, "urdf_models")
 }
 
+# Set to identification, attachment_root, classification, or grouping to reuse
+# that checkpoint and all earlier stages. None reruns and saves every stage.
+load_until = None
+
 def loadOntology(ontology_files):
     ontology_handler = OntologyManipulator()
 
@@ -44,10 +48,10 @@ def main():
     rclpy.init()
     try:
         ontology_handler = loadOntology(["component_ontology.owl"])
-        robots = loadRobots(["tiago_pro", "solo"])
+        robots = loadRobots(["pr2_standard"])
 
         for robot in robots:
-            convertUrdf2Ontology(robot, ontology_handler)
+            convertUrdf2Ontology(robot, ontology_handler, paths=paths, load_until=load_until)
     finally:
         rclpy.shutdown()
 
