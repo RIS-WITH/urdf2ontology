@@ -137,3 +137,6 @@ Input data:
         
         print(f"Validated {len(final_validated_links)} {self.keyword}s via consensus (Threshold: >= {majority_threshold}/{self.nb_runs} votes).")
         return final_validated_links
+    
+    def create_batches(self, candidates: List[Any], batch_size: int) -> List[List[Any]]:
+        return self._balanced_batches(candidates, batch_size)

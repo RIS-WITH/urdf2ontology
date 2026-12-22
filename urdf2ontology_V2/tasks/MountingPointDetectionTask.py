@@ -218,4 +218,6 @@ Input data:
 
         print(f"Validated {len(final_consensus)} finalized {self.keyword} chain roots.")
         return final_consensus
-    
+
+    def create_batches(self, candidates: List[Any], batch_size: int) -> List[List[Any]]:
+        return self._balanced_batches(candidates, batch_size)

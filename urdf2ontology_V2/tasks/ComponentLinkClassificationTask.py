@@ -140,6 +140,9 @@ Leafs and chains: {json.dumps(batch, indent=2)}"""
             results[target] = self.parent_context
         return results
 
+    def create_batches(self, candidates: List[Any], batch_size: int) -> List[List[Any]]:
+        return self._balanced_batches(candidates, batch_size)
+
     def _camel_case_keyword(self, keyword) -> str:
         words = keyword.split("_")
         new_words = [word.capitalize() for word in words]

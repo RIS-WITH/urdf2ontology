@@ -33,9 +33,10 @@ class PipelineBase():
                 print(f"[INFO] No more candidates to process for task {task_name}. Ending early.")
                 break
 
-            nb_batches = (len(candidates) + batch_size - 1) // batch_size
-            nb_elements_per_batch = (len(candidates) + nb_batches - 1) // nb_batches
-            batches = [candidates[i:i + nb_elements_per_batch] for i in range(0, len(candidates), nb_elements_per_batch)]
+            batches = task.create_batches(candidates, batch_size)
+            if not batches or any(not batch for batch in batches):
+                raise ValueError(f"{task_name} returned an empty batch plan")
+            nb_batches = len(batches)
 
             for batch_index, batch in enumerate(batches):
                 print(f"\033[32m--- Processing Batch {batch_index + 1}/{nb_batches} (Batch Size: {len(batch)}) ---\033[0m")
