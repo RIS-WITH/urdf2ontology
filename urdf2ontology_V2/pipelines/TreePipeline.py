@@ -89,7 +89,6 @@ class TreePipeline(PipelineBase):
             lambda: self.run_task(identification_task, links, batch_size=20, verbose=True),
             load,
         )
-        #run_results = ['eye_left_link', 'base_front_laser_link', 'base_imu_link', 'eye_right_link', 'base_rear_laser_link', 'head_front_camera_color_eye_frame', 'virtual_base_laser_link', 'base_antenna_left_link', 'base_antenna_right_link']
 
         print(f"\033[34mResults for {self.keyword} identification task:\033[0m")
         print(run_results)
@@ -108,7 +107,6 @@ class TreePipeline(PipelineBase):
             lambda: self.run_task(mounting_point_task, chains, batch_size=5, verbose=True),
             load,
         )
-        #run_results = {'base_imu_link': 'base_link', 'head_front_camera_color_eye_frame': 'head_2_link', 'base_antenna_right_link': 'base_link', 'base_antenna_left_link': 'base_link', 'base_rear_laser_link': 'base_link', 'eye_left_link': 'sellion_link', 'virtual_base_laser_link': 'base_link', 'eye_right_link': 'sellion_link', 'base_front_laser_link': 'base_link'}
 
         print(f"\033[34mResults for {self.keyword} mounting point detection task:\033[0m")
         print(run_results)
@@ -126,7 +124,6 @@ class TreePipeline(PipelineBase):
             lambda: self.run_classification_task(classification_task, chains, batch_size=5, verbose=True),
             load,
         )
-        #run_results = {'eye_left_link': 'VisualSensor', 'base_front_laser_link': 'RangingSensor', 'base_imu_link': 'IMU', 'eye_right_link': 'VisualSensor', 'base_rear_laser_link': 'RangingSensor', 'head_front_camera_color_eye_frame': 'MonocularCamera', 'virtual_base_laser_link': 'RangingSensor', 'base_antenna_left_link': 'Sensor', 'base_antenna_right_link': 'Sensor'}
 
         print(f"\033[34mResults for {self.keyword} link classification task:\033[0m")
         print(run_results)
@@ -143,13 +140,13 @@ class TreePipeline(PipelineBase):
             leaf: {
                 "type": component.type,
                 "attachment_point": component.attachment_point,
-                "kinematic_chain": component.kinematic_chain,
+                "kinematic_chain": component.kinematic_chain[::2],  # Only keep every links are mremoving the joints from the kinematic chain for the grouping task
             }
             for leaf, component in components.items()
         }
         run_results = self._run_stage(
             "grouping", checkpoint_inputs,
-            lambda: self.run_task(grouping_task, components, batch_size=20, verbose=True),
+            lambda: self.run_task(grouping_task, components, batch_size=10, verbose=True),
             load,
         )
 

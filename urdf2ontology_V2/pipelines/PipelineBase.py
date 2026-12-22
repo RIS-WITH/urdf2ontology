@@ -16,19 +16,9 @@ class PipelineBase():
         self.urdf_tree = urdf_tree
         self.keyword = keyword
         self.ontology_handler = ontology_handler
-        self._llm_module = None
+        self.llm_module = LLMInterface("gpt-oss:20b", 0.7)
         self.paths = paths
         self.abstracted_robot = AbstractedRobot(urdf_tree)
-
-    @property
-    def llm_module(self):
-        if self._llm_module is None:
-            self._llm_module = LLMInterface("gpt-oss:20b", 0.7)
-        return self._llm_module
-
-    @llm_module.setter
-    def llm_module(self, value):
-        self._llm_module = value
 
     def run_or_load_task_result(
         self, stage: str, inputs: Any, execute: Callable[[], Any], load: bool,
