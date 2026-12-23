@@ -152,3 +152,7 @@ class TreePipeline(PipelineBase):
 
         print(f"\033[34mResults for {self.keyword} link grouping task:\033[0m")
         print(run_results)
+
+        self.abstracted_robot.add_grouped_components(self.keyword, run_results)
+        print(f"\033[34mGrouped components for {self.keyword}:\033[0m")
+        print(self.abstracted_robot.grouped_components)

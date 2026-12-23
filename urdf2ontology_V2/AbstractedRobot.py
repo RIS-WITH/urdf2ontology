@@ -10,15 +10,50 @@ class RobotComponent:
         self.type = ""
         self.attachment_point = ""
 
+class GroupedComponent:
+    def __init__(self, components: List[RobotComponent]):
+        self.components = components
+        self.group_id = None  # This will be set when the group is finalized
+        self.mounting_point = None  # This will be set when the group is finalized
+
 class AbstractedRobot:
     def __init__(self, urdf_tree: URDFTree):
         self.urdf_tree = urdf_tree
         self.components = {}
+        self.grouped_components = {}
 
     def add_components(self, components_str):
         for component_id in components_str:
             self.components[component_id] = RobotComponent(id=component_id)
             self.components[component_id].kinematic_chain = self.urdf_tree.get_chain_from_leaf(component_id)
+
+    def add_grouped_components(self, keyword: str, groups: list):
+        for group_index, group in enumerate(groups):
+            grouped_components = [self.components[component_id] for component_id in group]
+            grouped_component = GroupedComponent(components=grouped_components)
+            grouped_component.group_id = keyword + f"_{group_index}"
+            self.grouped_components[group_index] = grouped_component
+
+            # Update the mounting point for each component in the group
+            # Finding the common mounting point for the group based on the kinematic chains of its components
+            # If all components do not share a common mounting point, we look if some mounting points are part of the kinematic chains of 
+            # other components in the group and choose the one that is the deeper in the kinematic tree.
+            mountng_point = ""
+            for component in grouped_components:
+                if mountng_point == "":
+                    mountng_point = component.attachment_point
+                elif mountng_point != component.attachment_point:
+                    # If the mounting points are different, we check if one is part of the kinematic chain of the other components
+                    if mountng_point in component.kinematic_chain:
+                        # If the current mounting point is part of the kinematic chain of the component, we keep it
+                        continue
+                    elif component.attachment_point in self.components[mountng_point].kinematic_chain:
+                        # If the component's mounting point is part of the kinematic chain of the current mounting point, we update it
+                        mountng_point = component.attachment_point
+                    else:
+                        # If neither mounting point is part of the other's kinematic chain, we keep the current mounting point
+                        continue
+            grouped_component.mounting_point = mountng_point
 
     def get_components(self):
         return self.components
