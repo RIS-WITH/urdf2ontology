@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "robot": "rbvogui_plus",
+  "keyword": "sensor",
+  "stage": "classification",
+  "inputs": {
+    "rear_rgbd_camera_color_optical_frame": [
+      "rear_rgbd_camera_base_link",
+      "rear_rgbd_camera_joint:fixed",
+      "rear_rgbd_camera_link",
+      "rear_rgbd_camera_color_joint:fixed",
+      "rear_rgbd_camera_color_frame",
+      "rear_rgbd_camera_color_optical_joint:fixed",
+      "rear_rgbd_camera_color_optical_frame"
+    ],
+    "front_laser_link": [
+      "front_laser_base_link",
+      "front_laser_joint:fixed",
+      "front_laser_link"
+    ],
+    "front_rgbd_camera_depth_optical_frame": [
+      "front_rgbd_camera_base_link",
+      "front_rgbd_camera_joint:fixed",
+      "front_rgbd_camera_link",
+      "front_rgbd_camera_depth_joint:fixed",
+      "front_rgbd_camera_depth_frame",
+      "front_rgbd_camera_depth_optical_joint:fixed",
+      "front_rgbd_camera_depth_optical_frame"
+    ],
+    "imu_link": [
+      "imu_base_link",
+      "imu_joint:fixed",
+      "imu_link"
+    ],
+    "rear_laser_link": [
+      "rear_laser_base_link",
+      "rear_laser_joint:fixed",
+      "rear_laser_link"
+    ],
+    "front_rgbd_camera_color_optical_frame": [
+      "front_rgbd_camera_base_link",
+      "front_rgbd_camera_joint:fixed",
+      "front_rgbd_camera_link",
+      "front_rgbd_camera_color_joint:fixed",
+      "front_rgbd_camera_color_frame",
+      "front_rgbd_camera_color_optical_joint:fixed",
+      "front_rgbd_camera_color_optical_frame"
+    ],
+    "front_rgbd_camera_infra2_optical_frame": [
+      "front_rgbd_camera_base_link",
+      "front_rgbd_camera_joint:fixed",
+      "front_rgbd_camera_link",
+      "front_rgbd_camera_infra2_joint:fixed",
+      "front_rgbd_camera_infra2_frame",
+      "front_rgbd_camera_infra2_optical_joint:fixed",
+      "front_rgbd_camera_infra2_optical_frame"
+    ],
+    "rear_rgbd_camera_depth_optical_frame": [
+      "rear_rgbd_camera_base_link",
+      "rear_rgbd_camera_joint:fixed",
+      "rear_rgbd_camera_link",
+      "rear_rgbd_camera_depth_joint:fixed",
+      "rear_rgbd_camera_depth_frame",
+      "rear_rgbd_camera_depth_optical_joint:fixed",
+      "rear_rgbd_camera_depth_optical_frame"
+    ],
+    "arm_ft_frame": [
+      "arm_ft_frame"
+    ],
+    "front_rgbd_camera_infra1_optical_frame": [
+      "front_rgbd_camera_base_link",
+      "front_rgbd_camera_joint:fixed",
+      "front_rgbd_camera_link",
+      "front_rgbd_camera_infra1_joint:fixed",
+      "front_rgbd_camera_infra1_frame",
+      "front_rgbd_camera_infra1_optical_joint:fixed",
+      "front_rgbd_camera_infra1_optical_frame"
+    ],
+    "rear_rgbd_camera_infra1_optical_frame": [
+      "rear_rgbd_camera_base_link",
+      "rear_rgbd_camera_joint:fixed",
+      "rear_rgbd_camera_link",
+      "rear_rgbd_camera_infra1_joint:fixed",
+      "rear_rgbd_camera_infra1_frame",
+      "rear_rgbd_camera_infra1_optical_joint:fixed",
+      "rear_rgbd_camera_infra1_optical_frame"
+    ],
+    "base_docking_contact": [
+      "base_docking_contact"
+    ],
+    "rear_rgbd_camera_infra2_optical_frame": [
+      "rear_rgbd_camera_base_link",
+      "rear_rgbd_camera_joint:fixed",
+      "rear_rgbd_camera_link",
+      "rear_rgbd_camera_infra2_joint:fixed",
+      "rear_rgbd_camera_infra2_frame",
+      "rear_rgbd_camera_infra2_optical_joint:fixed",
+      "rear_rgbd_camera_infra2_optical_frame"
+    ]
+  },
+  "result": {
+    "rear_rgbd_camera_color_optical_frame": "RGBDCamera",
+    "front_laser_link": "LaserRangeFinder",
+    "front_rgbd_camera_depth_optical_frame": "RGBDCamera",
+    "imu_link": "IMU",
+    "rear_laser_link": "LaserRangeFinder",
+    "front_rgbd_camera_color_optical_frame": "RGBDCamera",
+    "front_rgbd_camera_infra2_optical_frame": "Camera",
+    "rear_rgbd_camera_depth_optical_frame": "RGBDCamera",
+    "arm_ft_frame": "ForceTorqueSensor",
+    "front_rgbd_camera_infra1_optical_frame": "RGBDCamera",
+    "rear_rgbd_camera_infra1_optical_frame": "RGBDCamera",
+    "base_docking_contact": "ContactAndTactileSensor",
+    "rear_rgbd_camera_infra2_optical_frame": "RGBDCamera"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "robot": "tiago_pro",
+  "keyword": "sensor",
+  "stage": "grouping",
+  "inputs": {
+    "gripper_right_fingertip_right_link": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "arm_right_tool_link",
+      "kinematic_chain": [
+        "gripper_right_base_link",
+        "gripper_right_base_finger_right_link",
+        "gripper_right_inner_finger_right_link",
+        "gripper_right_fingertip_right_link"
+      ]
+    },
+    "eye_right_link": {
+      "type": "VisualSensor",
+      "attachment_point": "sellion_link",
+      "kinematic_chain": [
+        "eye_right_link"
+      ]
+    },
+    "base_rear_laser_link": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "base_rear_laser_link"
+      ]
+    },
+    "virtual_base_laser_link": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "virtual_base_laser_link"
+      ]
+    },
+    "gripper_left_fingertip_left_link": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "arm_left_tool_link",
+      "kinematic_chain": [
+        "gripper_left_base_link",
+        "gripper_left_base_finger_left_link",
+        "gripper_left_inner_finger_left_link",
+        "gripper_left_fingertip_left_link"
+      ]
+    },
+    "head_front_camera_color_eye_frame": {
+      "type": "MonocularCamera",
+      "attachment_point": "head_2_link",
+      "kinematic_chain": [
+        "head_front_camera_bottom_screw_frame",
+        "head_front_camera_link",
+        "head_front_camera_color_eye_frame"
+      ]
+    },
+    "base_front_laser_link": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "base_front_laser_link"
+      ]
+    },
+    "eye_left_link": {
+      "type": "VisualSensor",
+      "attachment_point": "sellion_link",
+      "kinematic_chain": [
+        "eye_left_link"
+      ]
+    },
+    "gripper_right_fingertip_left_link": {
+      "type": "Sensor",
+      "attachment_point": "arm_right_tool_link",
+      "kinematic_chain": [
+        "gripper_right_base_link",
+        "gripper_right_base_finger_left_link",
+        "gripper_right_inner_finger_left_link",
+        "gripper_right_fingertip_left_link"
+      ]
+    },
+    "base_imu_link": {
+      "type": "IMU",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "base_imu_link"
+      ]
+    },
+    "gripper_left_fingertip_right_link": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "arm_left_tool_link",
+      "kinematic_chain": [
+        "gripper_left_base_link",
+        "gripper_left_base_finger_right_link",
+        "gripper_left_inner_finger_right_link",
+        "gripper_left_fingertip_right_link"
+      ]
+    },
+    "base_antenna_left_link": {
+      "type": "Sensor",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "base_antenna_left_link"
+      ]
+    },
+    "base_antenna_right_link": {
+      "type": "Sensor",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "base_antenna_right_link"
+      ]
+    }
+  },
+  "result": [
+    [
+      "base_antenna_left_link"
+    ],
+    [
+      "base_antenna_right_link"
+    ],
+    [
+      "base_front_laser_link"
+    ],
+    [
+      "base_imu_link"
+    ],
+    [
+      "base_rear_laser_link"
+    ],
+    [
+      "eye_left_link",
+      "eye_right_link"
+    ],
+    [
+      "gripper_left_fingertip_left_link",
+      "gripper_left_fingertip_right_link"
+    ],
+    [
+      "gripper_right_fingertip_left_link",
+      "gripper_right_fingertip_right_link"
+    ],
+    [
+      "head_front_camera_color_eye_frame"
+    ],
+    [
+      "virtual_base_laser_link"
+    ]
+  ]
+}

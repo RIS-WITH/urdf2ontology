@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "robot": "ingenuity",
+  "keyword": "sensor",
+  "stage": "classification",
+  "inputs": {
+    "Frame_MHS_NAVCAM": []
+  },
+  "result": {
+    "Frame_MHS_NAVCAM": "Camera"
+  }
+}

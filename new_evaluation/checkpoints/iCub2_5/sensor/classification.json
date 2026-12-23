@@ -1,0 +1,714 @@
+{
+  "version": 1,
+  "robot": "iCub2_5",
+  "keyword": "sensor",
+  "stage": "classification",
+  "inputs": {
+    "r_lower_leg_skin_53": [
+      "r_lower_leg_skin_53"
+    ],
+    "r_forearm_skin_5": [
+      "r_forearm_skin_5"
+    ],
+    "r_forearm_skin_6": [
+      "r_forearm_skin_6"
+    ],
+    "l_sole_skin_1": [
+      "l_sole_skin_1"
+    ],
+    "l_arm_ft": [
+      "l_arm_ft"
+    ],
+    "chest_ems_gyro_eb4": [
+      "chest_ems_gyro_eb4"
+    ],
+    "l_sole_skin_22": [
+      "l_sole_skin_22"
+    ],
+    "r_lower_leg_skin_55": [
+      "r_lower_leg_skin_55"
+    ],
+    "r_sole_skin_0": [
+      "r_sole_skin_0"
+    ],
+    "r_lower_leg_skin_42": [
+      "r_lower_leg_skin_42"
+    ],
+    "r_lower_leg_skin_46": [
+      "r_lower_leg_skin_46"
+    ],
+    "r_forearm_skin_28": [
+      "r_forearm_skin_28"
+    ],
+    "l_forearm_skin_22": [
+      "l_forearm_skin_22"
+    ],
+    "r_forearm_skin_17": [
+      "r_forearm_skin_17"
+    ],
+    "l_forearm_skin_14": [
+      "l_forearm_skin_14"
+    ],
+    "l_forearm_skin_10": [
+      "l_forearm_skin_10"
+    ],
+    "l_sole_skin_9": [
+      "l_sole_skin_9"
+    ],
+    "l_foot_ft_gyro_3b13": [
+      "l_foot_ft_gyro_3b13"
+    ],
+    "r_upper_leg_back_contact": [
+      "r_upper_leg_back_contact"
+    ],
+    "r_forearm_skin_1": [
+      "r_forearm_skin_1"
+    ],
+    "l_forearm_skin_16": [
+      "l_forearm_skin_16"
+    ],
+    "r_lower_leg_skin_41": [
+      "r_lower_leg_skin_41"
+    ],
+    "l_forearm_skin_5": [
+      "l_forearm_skin_5"
+    ],
+    "r_leg_ft": [
+      "r_leg_ft"
+    ],
+    "r_sole_skin_10": [
+      "r_sole_skin_10"
+    ],
+    "r_forearm_skin_14": [
+      "r_forearm_skin_14"
+    ],
+    "r_lower_leg_skin_3": [
+      "r_lower_leg_skin_3"
+    ],
+    "r_lower_leg_ems_gyro_eb9": [
+      "r_lower_leg_ems_gyro_eb9"
+    ],
+    "l_lower_leg_ems_gyro_eb7": [
+      "l_lower_leg_ems_gyro_eb7"
+    ],
+    "l_sole_skin_28": [
+      "l_sole_skin_28"
+    ],
+    "l_sole_skin_0": [
+      "l_sole_skin_0"
+    ],
+    "l_sole_skin_2": [
+      "l_sole_skin_2"
+    ],
+    "l_forearm_skin_13": [
+      "l_forearm_skin_13"
+    ],
+    "l_upper_leg_ems_gyro_eb10": [
+      "l_upper_leg_ems_gyro_eb10"
+    ],
+    "r_lower_leg_skin_36": [
+      "r_lower_leg_skin_36"
+    ],
+    "r_upper_leg_ems_gyro_eb11": [
+      "r_upper_leg_ems_gyro_eb11"
+    ],
+    "l_forearm_skin_9": [
+      "l_forearm_skin_9"
+    ],
+    "r_lower_leg_skin_0": [
+      "r_lower_leg_skin_0"
+    ],
+    "l_foot_ft": [
+      "l_foot_ft"
+    ],
+    "l_forearm_skin_19": [
+      "l_forearm_skin_19"
+    ],
+    "l_sole_skin_3": [
+      "l_sole_skin_3"
+    ],
+    "r_forearm_skin_0": [
+      "r_forearm_skin_0"
+    ],
+    "l_sole_skin_18": [
+      "l_sole_skin_18"
+    ],
+    "r_forearm_skin_4": [
+      "r_forearm_skin_4"
+    ],
+    "r_foot_ft": [
+      "r_foot_ft"
+    ],
+    "r_lower_leg_skin_11": [
+      "r_lower_leg_skin_11"
+    ],
+    "l_sole_skin_13": [
+      "l_sole_skin_13"
+    ],
+    "r_lower_leg_skin_43": [
+      "r_lower_leg_skin_43"
+    ],
+    "r_lower_leg_skin_21": [
+      "r_hip_3",
+      "r_hip_yaw:revolute",
+      "r_upper_leg",
+      "r_knee:revolute",
+      "r_lower_leg",
+      "r_lower_leg_skin_21_fixed_joint:fixed",
+      "r_lower_leg_skin_21"
+    ],
+    "r_sole_skin_19": [
+      "r_sole_skin_19"
+    ],
+    "r_forearm_skin_25": [
+      "r_forearm_skin_25"
+    ],
+    "l_sole_skin_25": [
+      "l_sole_skin_25"
+    ],
+    "r_lower_leg_skin_17": [
+      "r_lower_leg_skin_17"
+    ],
+    "r_lower_leg_skin_9": [
+      "r_lower_leg_skin_9"
+    ],
+    "r_lower_leg_skin_6": [
+      "r_lower_leg_skin_6"
+    ],
+    "r_lower_leg_skin_4": [
+      "r_lower_leg_skin_4"
+    ],
+    "r_lower_leg_skin_51": [
+      "r_lower_leg_skin_51"
+    ],
+    "r_lower_leg_skin_54": [
+      "r_lower_leg_skin_54"
+    ],
+    "r_sole_skin_21": [
+      "r_sole_skin_21"
+    ],
+    "r_forearm_skin_16": [
+      "r_forearm_skin_16"
+    ],
+    "r_arm_ft": [
+      "r_arm_ft"
+    ],
+    "r_foot_ft_gyro_3b14": [
+      "r_foot_ft_gyro_3b14"
+    ],
+    "r_lower_leg_skin_61": [
+      "r_lower_leg_skin_61"
+    ],
+    "l_sole_skin_10": [
+      "l_sole_skin_10"
+    ],
+    "l_forearm_skin_28": [
+      "l_forearm_skin_28"
+    ],
+    "l_sole_skin_11": [
+      "l_sole_skin_11"
+    ],
+    "r_lower_leg_skin_16": [
+      "r_lower_leg_skin_16"
+    ],
+    "imu_frame": [
+      "imu_frame"
+    ],
+    "l_sole_skin_12": [
+      "l_sole_skin_12"
+    ],
+    "r_lower_leg_skin_19": [
+      "r_lower_leg_skin_19"
+    ],
+    "r_sole_skin_13": [
+      "r_sole_skin_13"
+    ],
+    "r_forearm_skin_29": [
+      "r_forearm_skin_29"
+    ],
+    "r_lower_leg_skin_28": [
+      "r_lower_leg_skin_28"
+    ],
+    "root_link_ems_gyro_eb5": [
+      "root_link_ems_gyro_eb5"
+    ],
+    "r_forearm_skin_9": [
+      "r_forearm_skin_9"
+    ],
+    "r_lower_leg_skin_35": [
+      "r_lower_leg_skin_35"
+    ],
+    "l_forearm_skin_17": [
+      "l_forearm_skin_17"
+    ],
+    "r_lower_leg_skin_50": [
+      "r_lower_leg_skin_50"
+    ],
+    "l_sole_skin_4": [
+      "l_sole_skin_4"
+    ],
+    "l_sole_skin_15": [
+      "l_sole_skin_15"
+    ],
+    "r_sole_skin_28": [
+      "r_sole_skin_28"
+    ],
+    "l_sole_skin_20": [
+      "l_sole_skin_20"
+    ],
+    "r_lower_leg_skin_5": [
+      "r_lower_leg_skin_5"
+    ],
+    "r_lower_leg_skin_32": [
+      "r_lower_leg_skin_32"
+    ],
+    "l_sole_skin_19": [
+      "l_sole_skin_19"
+    ],
+    "l_sole_skin_27": [
+      "l_sole_skin_27"
+    ],
+    "chest_ems_gyro_eb2": [
+      "chest_ems_gyro_eb2"
+    ],
+    "r_forearm_skin_3": [
+      "r_forearm_skin_3"
+    ],
+    "r_lower_leg_skin_10": [
+      "r_lower_leg_skin_10"
+    ],
+    "r_lower_leg_skin_60": [
+      "r_lower_leg_skin_60"
+    ],
+    "r_lower_leg_skin_15": [
+      "r_lower_leg_skin_15"
+    ],
+    "l_sole_skin_8": [
+      "l_sole_skin_8"
+    ],
+    "r_lower_leg_skin_49": [
+      "r_lower_leg_skin_49"
+    ],
+    "r_sole_skin_29": [
+      "r_sole_skin_29"
+    ],
+    "r_sole_skin_11": [
+      "r_sole_skin_11"
+    ],
+    "l_sole_skin_21": [
+      "l_sole_skin_21"
+    ],
+    "r_upper_leg_ft_gyro_3b11": [
+      "r_upper_leg_ft_gyro_3b11"
+    ],
+    "l_forearm_skin_12": [
+      "root_link",
+      "torso_pitch:revolute",
+      "torso_1",
+      "torso_roll:revolute",
+      "torso_2",
+      "torso_yaw:revolute",
+      "chest",
+      "l_shoulder_pitch:revolute",
+      "l_shoulder_1",
+      "l_shoulder_roll:revolute",
+      "l_shoulder_2",
+      "l_shoulder_yaw:revolute",
+      "l_shoulder_3",
+      "l_arm_ft_sensor:fixed",
+      "l_upper_arm",
+      "l_elbow:revolute",
+      "l_elbow_1",
+      "l_wrist_prosup:revolute",
+      "l_forearm",
+      "l_forearm_skin_12_fixed_joint:fixed",
+      "l_forearm_skin_12"
+    ],
+    "l_sole_skin_29": [
+      "l_sole_skin_29"
+    ],
+    "r_lower_leg_skin_37": [
+      "r_lower_leg_skin_37"
+    ],
+    "r_upper_leg_ems_gyro_eb8": [
+      "r_upper_leg_ems_gyro_eb8"
+    ],
+    "r_lower_leg_skin_20": [
+      "r_lower_leg_skin_20"
+    ],
+    "l_forearm_skin_25": [
+      "l_forearm_skin_25"
+    ],
+    "r_forearm_skin_15": [
+      "r_forearm_skin_15"
+    ],
+    "r_lower_leg_skin_31": [
+      "r_lower_leg_skin_31"
+    ],
+    "l_forearm_skin_11": [
+      "l_forearm_skin_11"
+    ],
+    "r_sole_skin_9": [
+      "r_sole_skin_9"
+    ],
+    "r_sole_skin_2": [
+      "r_sole_skin_2"
+    ],
+    "r_forearm_skin_10": [
+      "r_forearm_skin_10"
+    ],
+    "r_forearm_skin_12": [
+      "r_forearm_skin_12"
+    ],
+    "r_sole_skin_15": [
+      "r_sole_skin_15"
+    ],
+    "r_forearm_skin_19": [
+      "r_forearm_skin_19"
+    ],
+    "r_sole_skin_27": [
+      "r_sole_skin_27"
+    ],
+    "l_forearm_skin_0": [
+      "l_forearm_skin_0"
+    ],
+    "r_forearm_skin_8": [
+      "r_forearm_skin_8"
+    ],
+    "l_sole_skin_24": [
+      "l_sole_skin_24"
+    ],
+    "r_sole_skin_14": [
+      "r_sole_skin_14"
+    ],
+    "r_sole_skin_26": [
+      "r_sole_skin_26"
+    ],
+    "l_forearm_skin_1": [
+      "l_forearm_skin_1"
+    ],
+    "l_forearm_skin_24": [
+      "l_forearm_skin_24"
+    ],
+    "r_sole_skin_22": [
+      "r_sole_skin_22"
+    ],
+    "chest_ems_gyro_eb1": [
+      "chest_ems_gyro_eb1"
+    ],
+    "r_forearm_skin_11": [
+      "r_forearm_skin_11"
+    ],
+    "l_forearm_skin_2": [
+      "l_forearm_skin_2"
+    ],
+    "l_forearm_skin_29": [
+      "l_forearm_skin_29"
+    ],
+    "r_forearm_skin_2": [
+      "r_forearm_skin_2"
+    ],
+    "l_upper_leg_ems_gyro_eb6": [
+      "l_upper_leg_ems_gyro_eb6"
+    ],
+    "r_sole_skin_17": [
+      "r_sole_skin_17"
+    ],
+    "l_upper_leg_ft_gyro_3b12": [
+      "l_upper_leg_ft_gyro_3b12"
+    ],
+    "r_lower_leg_skin_52": [
+      "r_lower_leg_skin_52"
+    ],
+    "r_lower_leg_skin_47": [
+      "r_lower_leg_skin_47"
+    ],
+    "r_sole_skin_1": [
+      "r_sole_skin_1"
+    ],
+    "r_sole_skin_8": [
+      "r_sole_skin_8"
+    ],
+    "l_sole_skin_14": [
+      "l_sole_skin_14"
+    ],
+    "r_sole_skin_3": [
+      "r_sole_skin_3"
+    ],
+    "r_sole_skin_18": [
+      "r_sole_skin_18"
+    ],
+    "r_lower_leg_skin_38": [
+      "r_lower_leg_skin_38"
+    ],
+    "r_forearm_skin_7": [
+      "r_forearm_skin_7"
+    ],
+    "r_lower_leg_skin_29": [
+      "r_lower_leg_skin_29"
+    ],
+    "l_forearm_skin_15": [
+      "l_forearm_skin_15"
+    ],
+    "l_forearm_skin_6": [
+      "l_forearm_skin_6"
+    ],
+    "l_forearm_skin_7": [
+      "l_forearm_skin_7"
+    ],
+    "r_sole_skin_12": [
+      "r_sole_skin_12"
+    ],
+    "l_sole_skin_17": [
+      "l_sole_skin_17"
+    ],
+    "chest_ems_gyro_eb3": [
+      "chest_ems_gyro_eb3"
+    ],
+    "r_sole_skin_4": [
+      "r_sole_skin_4"
+    ],
+    "l_forearm_skin_3": [
+      "l_forearm_skin_3"
+    ],
+    "r_forearm_skin_13": [
+      "r_forearm_skin_13"
+    ],
+    "r_sole_skin_25": [
+      "r_sole_skin_25"
+    ],
+    "r_sole_skin_24": [
+      "r_sole_skin_24"
+    ],
+    "r_lower_leg_skin_14": [
+      "r_lower_leg_skin_14"
+    ],
+    "head_imu_0": [
+      "head_imu_0"
+    ],
+    "r_arm_ft_imu": [
+      "r_arm_ft_imu"
+    ],
+    "l_arm_ft_imu": [
+      "l_arm_ft_imu"
+    ],
+    "r_lower_leg_skin_56": [
+      "r_lower_leg_skin_56"
+    ],
+    "l_forearm_skin_8": [
+      "l_forearm_skin_8"
+    ],
+    "r_forearm_skin_24": [
+      "r_forearm_skin_24"
+    ],
+    "r_forearm_skin_22": [
+      "r_forearm_skin_22"
+    ],
+    "l_forearm_skin_4": [
+      "l_forearm_skin_4"
+    ],
+    "l_upper_leg_back_contact": [
+      "l_upper_leg_back_contact"
+    ],
+    "l_sole_skin_26": [
+      "l_hip_3",
+      "l_hip_yaw:revolute",
+      "l_upper_leg",
+      "l_knee:revolute",
+      "l_lower_leg",
+      "l_ankle_pitch:revolute",
+      "l_ankle_1",
+      "l_ankle_roll:revolute",
+      "l_ankle_2",
+      "l_foot_ft_sensor:fixed",
+      "l_foot",
+      "l_sole_skin_26_fixed_joint:fixed",
+      "l_sole_skin_26"
+    ],
+    "r_sole_skin_20": [
+      "r_hip_3",
+      "r_hip_yaw:revolute",
+      "r_upper_leg",
+      "r_knee:revolute",
+      "r_lower_leg",
+      "r_ankle_pitch:revolute",
+      "r_ankle_1",
+      "r_ankle_roll:revolute",
+      "r_ankle_2",
+      "r_foot_ft_sensor:fixed",
+      "r_foot",
+      "r_sole_skin_20_fixed_joint:fixed",
+      "r_sole_skin_20"
+    ],
+    "l_leg_ft": [
+      "l_hip_3",
+      "l_leg_ft_fixed_joint:fixed",
+      "l_leg_ft"
+    ]
+  },
+  "result": {
+    "r_lower_leg_skin_53": "ContactAndTactileSensor",
+    "r_forearm_skin_5": "ContactAndTactileSensor",
+    "r_forearm_skin_6": "ContactAndTactileSensor",
+    "l_sole_skin_1": "FootContactSensor",
+    "l_arm_ft": "ForceTorqueSensor",
+    "chest_ems_gyro_eb4": "IMU",
+    "l_sole_skin_22": "ContactAndTactileSensor",
+    "r_lower_leg_skin_55": "ContactAndTactileSensor",
+    "r_sole_skin_0": "ContactAndTactileSensor",
+    "r_lower_leg_skin_42": "ContactAndTactileSensor",
+    "r_lower_leg_skin_46": "ContactAndTactileSensor",
+    "r_forearm_skin_28": "ContactAndTactileSensor",
+    "l_forearm_skin_22": "ContactAndTactileSensor",
+    "r_forearm_skin_17": "ContactAndTactileSensor",
+    "l_forearm_skin_14": "ContactAndTactileSensor",
+    "l_forearm_skin_10": "ContactAndTactileSensor",
+    "l_sole_skin_9": "ContactAndTactileSensor",
+    "l_foot_ft_gyro_3b13": "IMU",
+    "r_upper_leg_back_contact": "ContactAndTactileSensor",
+    "r_forearm_skin_1": "ContactAndTactileSensor",
+    "l_forearm_skin_16": "ContactAndTactileSensor",
+    "r_lower_leg_skin_41": "ContactAndTactileSensor",
+    "l_forearm_skin_5": "ContactAndTactileSensor",
+    "r_leg_ft": "ContactAndTactileSensor",
+    "r_sole_skin_10": "TactileMatrix",
+    "r_forearm_skin_14": "TactileMatrix",
+    "r_lower_leg_skin_3": "TactileMatrix",
+    "r_lower_leg_ems_gyro_eb9": "IMU",
+    "l_lower_leg_ems_gyro_eb7": "IMU",
+    "l_sole_skin_28": "TactileMatrix",
+    "l_sole_skin_0": "ContactAndTactileSensor",
+    "l_sole_skin_2": "ContactAndTactileSensor",
+    "l_forearm_skin_13": "ContactAndTactileSensor",
+    "l_upper_leg_ems_gyro_eb10": "IMU",
+    "r_lower_leg_skin_36": "ContactAndTactileSensor",
+    "r_upper_leg_ems_gyro_eb11": "IMU",
+    "l_forearm_skin_9": "TactileMatrix",
+    "r_lower_leg_skin_0": "TactileMatrix",
+    "l_foot_ft": "ForceTorqueSensor",
+    "l_forearm_skin_19": "TactileMatrix",
+    "l_sole_skin_3": "TactileMatrix",
+    "r_forearm_skin_0": "ContactAndTactileSensor",
+    "l_sole_skin_18": "ContactAndTactileSensor",
+    "r_forearm_skin_4": "ContactAndTactileSensor",
+    "r_foot_ft": "ForceTorqueSensor",
+    "r_lower_leg_skin_11": "ContactAndTactileSensor",
+    "l_sole_skin_13": "ContactAndTactileSensor",
+    "r_lower_leg_skin_43": "ContactAndTactileSensor",
+    "r_lower_leg_skin_21": "ContactAndTactileSensor",
+    "r_sole_skin_19": "ContactAndTactileSensor",
+    "r_forearm_skin_25": "ContactAndTactileSensor",
+    "l_sole_skin_25": "ContactAndTactileSensor",
+    "r_lower_leg_skin_17": "ContactAndTactileSensor",
+    "r_lower_leg_skin_9": "ContactAndTactileSensor",
+    "r_lower_leg_skin_6": "ContactAndTactileSensor",
+    "r_lower_leg_skin_4": "ContactAndTactileSensor",
+    "r_lower_leg_skin_51": "ContactAndTactileSensor",
+    "r_lower_leg_skin_54": "ContactAndTactileSensor",
+    "r_sole_skin_21": "FootContactSensor",
+    "r_forearm_skin_16": "ContactAndTactileSensor",
+    "r_arm_ft": "ForceTorqueSensor",
+    "r_foot_ft_gyro_3b14": "ForceTorqueSensor",
+    "r_lower_leg_skin_61": "ContactAndTactileSensor",
+    "l_sole_skin_10": "ContactAndTactileSensor",
+    "l_forearm_skin_28": "ContactAndTactileSensor",
+    "l_sole_skin_11": "ContactAndTactileSensor",
+    "r_lower_leg_skin_16": "ContactAndTactileSensor",
+    "imu_frame": "IMU",
+    "l_sole_skin_12": "FootContactSensor",
+    "r_lower_leg_skin_19": "ContactAndTactileSensor",
+    "r_sole_skin_13": "FootContactSensor",
+    "r_forearm_skin_29": "ContactAndTactileSensor",
+    "r_lower_leg_skin_28": "TactileMatrix",
+    "root_link_ems_gyro_eb5": "IMU",
+    "r_forearm_skin_9": "TactileMatrix",
+    "r_lower_leg_skin_35": "TactileMatrix",
+    "l_forearm_skin_17": "TactileMatrix",
+    "r_lower_leg_skin_50": "ContactAndTactileSensor",
+    "l_sole_skin_4": "ContactAndTactileSensor",
+    "l_sole_skin_15": "ContactAndTactileSensor",
+    "r_sole_skin_28": "ContactAndTactileSensor",
+    "l_sole_skin_20": "ContactAndTactileSensor",
+    "r_lower_leg_skin_5": "ContactAndTactileSensor",
+    "r_lower_leg_skin_32": "ContactAndTactileSensor",
+    "l_sole_skin_19": "ContactAndTactileSensor",
+    "l_sole_skin_27": "ContactAndTactileSensor",
+    "chest_ems_gyro_eb2": "IMU",
+    "r_forearm_skin_3": "ContactAndTactileSensor",
+    "r_lower_leg_skin_10": "ContactAndTactileSensor",
+    "r_lower_leg_skin_60": "ContactAndTactileSensor",
+    "r_lower_leg_skin_15": "ContactAndTactileSensor",
+    "l_sole_skin_8": "ContactAndTactileSensor",
+    "r_lower_leg_skin_49": "ContactAndTactileSensor",
+    "r_sole_skin_29": "ContactAndTactileSensor",
+    "r_sole_skin_11": "ContactAndTactileSensor",
+    "l_sole_skin_21": "ContactAndTactileSensor",
+    "r_upper_leg_ft_gyro_3b11": "ForceTorqueSensor",
+    "l_forearm_skin_12": "ContactAndTactileSensor",
+    "l_sole_skin_29": "ContactAndTactileSensor",
+    "r_lower_leg_skin_37": "ContactAndTactileSensor",
+    "r_upper_leg_ems_gyro_eb8": "IMU",
+    "r_lower_leg_skin_20": "ContactAndTactileSensor",
+    "l_forearm_skin_25": "ContactAndTactileSensor",
+    "r_forearm_skin_15": "ContactAndTactileSensor",
+    "r_lower_leg_skin_31": "ContactAndTactileSensor",
+    "l_forearm_skin_11": "TactileMatrix",
+    "r_sole_skin_9": "TactileMatrix",
+    "r_sole_skin_2": "TactileMatrix",
+    "r_forearm_skin_10": "TactileMatrix",
+    "r_forearm_skin_12": "TactileMatrix",
+    "r_sole_skin_15": "ContactAndTactileSensor",
+    "r_forearm_skin_19": "ContactAndTactileSensor",
+    "r_sole_skin_27": "ContactAndTactileSensor",
+    "l_forearm_skin_0": "ContactAndTactileSensor",
+    "r_forearm_skin_8": "ContactAndTactileSensor",
+    "l_sole_skin_24": "ContactAndTactileSensor",
+    "r_sole_skin_14": "ContactAndTactileSensor",
+    "r_sole_skin_26": "ContactAndTactileSensor",
+    "l_forearm_skin_1": "ContactAndTactileSensor",
+    "l_forearm_skin_24": "ContactAndTactileSensor",
+    "r_sole_skin_22": "ContactAndTactileSensor",
+    "chest_ems_gyro_eb1": "IMU",
+    "r_forearm_skin_11": "ContactAndTactileSensor",
+    "l_forearm_skin_2": "ContactAndTactileSensor",
+    "l_forearm_skin_29": "ContactAndTactileSensor",
+    "r_forearm_skin_2": "ContactAndTactileSensor",
+    "l_upper_leg_ems_gyro_eb6": "IMU",
+    "r_sole_skin_17": "ContactAndTactileSensor",
+    "l_upper_leg_ft_gyro_3b12": "IMU",
+    "r_lower_leg_skin_52": "ContactAndTactileSensor",
+    "r_lower_leg_skin_47": "ContactAndTactileSensor",
+    "r_sole_skin_1": "ContactAndTactileSensor",
+    "r_sole_skin_8": "ContactAndTactileSensor",
+    "l_sole_skin_14": "ContactAndTactileSensor",
+    "r_sole_skin_3": "FootContactSensor",
+    "r_sole_skin_18": "FootContactSensor",
+    "r_lower_leg_skin_38": "ContactAndTactileSensor",
+    "r_forearm_skin_7": "ContactAndTactileSensor",
+    "r_lower_leg_skin_29": "ContactAndTactileSensor",
+    "l_forearm_skin_15": "ContactAndTactileSensor",
+    "l_forearm_skin_6": "ContactAndTactileSensor",
+    "l_forearm_skin_7": "ContactAndTactileSensor",
+    "r_sole_skin_12": "ContactAndTactileSensor",
+    "l_sole_skin_17": "TactileMatrix",
+    "chest_ems_gyro_eb3": "IMU",
+    "r_sole_skin_4": "TactileMatrix",
+    "l_forearm_skin_3": "TactileMatrix",
+    "r_forearm_skin_13": "TactileMatrix",
+    "r_sole_skin_25": "TactileMatrix",
+    "r_sole_skin_24": "FootContactSensor",
+    "r_lower_leg_skin_14": "ContactAndTactileSensor",
+    "head_imu_0": "IMU",
+    "r_arm_ft_imu": "IMU",
+    "l_arm_ft_imu": "IMU",
+    "r_lower_leg_skin_56": "ContactAndTactileSensor",
+    "l_forearm_skin_8": "ContactAndTactileSensor",
+    "r_forearm_skin_24": "ContactAndTactileSensor",
+    "r_forearm_skin_22": "ContactAndTactileSensor",
+    "l_forearm_skin_4": "ContactAndTactileSensor",
+    "l_upper_leg_back_contact": "ContactAndTactileSensor",
+    "l_sole_skin_26": "FootContactSensor",
+    "r_sole_skin_20": "FootContactSensor",
+    "l_leg_ft": "FootContactSensor"
+  }
+}

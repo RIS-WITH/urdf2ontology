@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "robot": "pepper",
+  "keyword": "sensor",
+  "stage": "grouping",
+  "inputs": {
+    "ImuBaseAccelerometer_frame": {
+      "type": "IMU",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "ImuBaseAccelerometer_frame"
+      ]
+    },
+    "LHandTouchBack_frame": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_wrist",
+      "kinematic_chain": [
+        "LHandTouchBack_frame"
+      ]
+    },
+    "ChestButton_frame": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "torso",
+      "kinematic_chain": [
+        "ChestButton_frame"
+      ]
+    },
+    "SurroundingLeftLaser_frame": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "SurroundingLeftLaser_frame"
+      ]
+    },
+    "RHandTouchBack_frame": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_wrist",
+      "kinematic_chain": [
+        "RHandTouchBack_frame"
+      ]
+    },
+    "SurroundingFrontLaser_frame": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "SurroundingFrontLaser_frame"
+      ]
+    },
+    "CameraTop_optical_frame": {
+      "type": "Camera",
+      "attachment_point": "Head",
+      "kinematic_chain": [
+        "CameraTop_frame",
+        "CameraTop_optical_frame"
+      ]
+    },
+    "BumperFL_frame": {
+      "type": "BumperSensor",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "BumperFL_frame"
+      ]
+    },
+    "ShovelLaser_frame": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "ShovelLaser_frame"
+      ]
+    },
+    "HeadTouchFront_frame": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "Head",
+      "kinematic_chain": [
+        "HeadTouchFront_frame"
+      ]
+    },
+    "SurroundingRightLaser_device_frame": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "SurroundingRightLaser_device_frame"
+      ]
+    },
+    "VerticalRightLaser_frame": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "VerticalRightLaser_frame"
+      ]
+    },
+    "VerticalLeftLaser_frame": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "VerticalLeftLaser_frame"
+      ]
+    },
+    "SonarFront_frame": {
+      "type": "AcousticSensor",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "SonarFront_frame"
+      ]
+    },
+    "ImuTorsoGyrometer_frame": {
+      "type": "IMU",
+      "attachment_point": "torso",
+      "kinematic_chain": [
+        "ImuTorsoGyrometer_frame"
+      ]
+    },
+    "CameraDepth_optical_frame": {
+      "type": "Camera",
+      "attachment_point": "Head",
+      "kinematic_chain": [
+        "CameraDepth_frame",
+        "CameraDepth_optical_frame"
+      ]
+    },
+    "HeadTouchRear_frame": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "Head",
+      "kinematic_chain": [
+        "HeadTouchRear_frame"
+      ]
+    },
+    "HeadTouchMiddle_frame": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "Head",
+      "kinematic_chain": [
+        "HeadTouchMiddle_frame"
+      ]
+    },
+    "BumperB_frame": {
+      "type": "BumperSensor",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "BumperB_frame"
+      ]
+    },
+    "SurroundingRightLaser_frame": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "SurroundingRightLaser_frame"
+      ]
+    },
+    "SurroundingFrontLaser_device_frame": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "SurroundingFrontLaser_device_frame"
+      ]
+    },
+    "BumperFR_frame": {
+      "type": "BumperSensor",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "BumperFR_frame"
+      ]
+    },
+    "SurroundingLeftLaser_device_frame": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "SurroundingLeftLaser_device_frame"
+      ]
+    },
+    "CameraBottom_optical_frame": {
+      "type": "Camera",
+      "attachment_point": "Head",
+      "kinematic_chain": [
+        "CameraBottom_frame",
+        "CameraBottom_optical_frame"
+      ]
+    },
+    "ImuTorsoAccelerometer_frame": {
+      "type": "IMU",
+      "attachment_point": "torso",
+      "kinematic_chain": [
+        "ImuTorsoAccelerometer_frame"
+      ]
+    },
+    "SonarBack_frame": {
+      "type": "AcousticSensor",
+      "attachment_point": "Tibia",
+      "kinematic_chain": [
+        "SonarBack_frame"
+      ]
+    }
+  },
+  "result": [
+    [
+      "BumperB_frame"
+    ],
+    [
+      "BumperFL_frame"
+    ],
+    [
+      "BumperFR_frame"
+    ],
+    [
+      "CameraBottom_optical_frame"
+    ],
+    [
+      "CameraDepth_optical_frame"
+    ],
+    [
+      "CameraTop_optical_frame"
+    ],
+    [
+      "ChestButton_frame"
+    ],
+    [
+      "HeadTouchFront_frame"
+    ],
+    [
+      "HeadTouchMiddle_frame"
+    ],
+    [
+      "HeadTouchRear_frame"
+    ],
+    [
+      "ImuBaseAccelerometer_frame"
+    ],
+    [
+      "ImuTorsoAccelerometer_frame",
+      "ImuTorsoGyrometer_frame"
+    ],
+    [
+      "LHandTouchBack_frame"
+    ],
+    [
+      "RHandTouchBack_frame"
+    ],
+    [
+      "ShovelLaser_frame"
+    ],
+    [
+      "SonarBack_frame"
+    ],
+    [
+      "SonarFront_frame"
+    ],
+    [
+      "SurroundingFrontLaser_device_frame",
+      "SurroundingFrontLaser_frame"
+    ],
+    [
+      "SurroundingLeftLaser_device_frame",
+      "SurroundingLeftLaser_frame"
+    ],
+    [
+      "SurroundingRightLaser_device_frame",
+      "SurroundingRightLaser_frame"
+    ],
+    [
+      "VerticalLeftLaser_frame"
+    ],
+    [
+      "VerticalRightLaser_frame"
+    ]
+  ]
+}

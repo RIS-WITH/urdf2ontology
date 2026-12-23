@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "robot": "pr2_standard",
+  "keyword": "sensor",
+  "stage": "grouping",
+  "inputs": {
+    "laser_tilt_link": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "torso_lift_link",
+      "kinematic_chain": [
+        "laser_tilt_mount_link",
+        "laser_tilt_link"
+      ]
+    },
+    "narrow_stereo_gazebo_r_stereo_camera_optical_frame": {
+      "type": "StereoCamera",
+      "attachment_point": "head_plate_frame",
+      "kinematic_chain": [
+        "sensor_mount_link",
+        "double_stereo_link",
+        "narrow_stereo_link",
+        "narrow_stereo_gazebo_l_stereo_camera_frame",
+        "narrow_stereo_gazebo_r_stereo_camera_frame",
+        "narrow_stereo_gazebo_r_stereo_camera_optical_frame"
+      ]
+    },
+    "l_forearm_cam_optical_frame": {
+      "type": "Camera",
+      "attachment_point": "l_forearm_roll_link",
+      "kinematic_chain": [
+        "l_forearm_cam_frame",
+        "l_forearm_cam_optical_frame"
+      ]
+    },
+    "imu_link": {
+      "type": "IMU",
+      "attachment_point": "torso_lift_link",
+      "kinematic_chain": [
+        "imu_link"
+      ]
+    },
+    "base_laser_link": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "base_laser_link"
+      ]
+    },
+    "wide_stereo_gazebo_l_stereo_camera_optical_frame": {
+      "type": "StereoCamera",
+      "attachment_point": "head_plate_frame",
+      "kinematic_chain": [
+        "sensor_mount_link",
+        "double_stereo_link",
+        "wide_stereo_link",
+        "wide_stereo_gazebo_l_stereo_camera_frame",
+        "wide_stereo_gazebo_l_stereo_camera_optical_frame"
+      ]
+    },
+    "wide_stereo_optical_frame": {
+      "type": "StereoCamera",
+      "attachment_point": "head_plate_frame",
+      "kinematic_chain": [
+        "sensor_mount_link",
+        "double_stereo_link",
+        "wide_stereo_link",
+        "wide_stereo_optical_frame"
+      ]
+    },
+    "narrow_stereo_gazebo_l_stereo_camera_optical_frame": {
+      "type": "StereoCamera",
+      "attachment_point": "head_plate_frame",
+      "kinematic_chain": [
+        "sensor_mount_link",
+        "double_stereo_link",
+        "narrow_stereo_link",
+        "narrow_stereo_gazebo_l_stereo_camera_frame",
+        "narrow_stereo_gazebo_l_stereo_camera_optical_frame"
+      ]
+    },
+    "l_gripper_motor_accelerometer_link": {
+      "type": "IMU",
+      "attachment_point": "l_gripper_palm_link",
+      "kinematic_chain": [
+        "l_gripper_motor_accelerometer_link"
+      ]
+    },
+    "high_def_optical_frame": {
+      "type": "Camera",
+      "attachment_point": "head_plate_frame",
+      "kinematic_chain": [
+        "sensor_mount_link",
+        "high_def_frame",
+        "high_def_optical_frame"
+      ]
+    },
+    "r_gripper_motor_accelerometer_link": {
+      "type": "IMU",
+      "attachment_point": "r_gripper_palm_link",
+      "kinematic_chain": [
+        "r_gripper_motor_accelerometer_link"
+      ]
+    },
+    "wide_stereo_gazebo_r_stereo_camera_optical_frame": {
+      "type": "StereoCamera",
+      "attachment_point": "head_plate_frame",
+      "kinematic_chain": [
+        "sensor_mount_link",
+        "double_stereo_link",
+        "wide_stereo_link",
+        "wide_stereo_gazebo_l_stereo_camera_frame",
+        "wide_stereo_gazebo_r_stereo_camera_frame",
+        "wide_stereo_gazebo_r_stereo_camera_optical_frame"
+      ]
+    },
+    "r_forearm_cam_optical_frame": {
+      "type": "Camera",
+      "attachment_point": "r_forearm_roll_link",
+      "kinematic_chain": [
+        "r_forearm_cam_frame",
+        "r_forearm_cam_optical_frame"
+      ]
+    },
+    "narrow_stereo_optical_frame": {
+      "type": "StereoCamera",
+      "attachment_point": "head_plate_frame",
+      "kinematic_chain": [
+        "sensor_mount_link",
+        "double_stereo_link",
+        "narrow_stereo_link",
+        "narrow_stereo_optical_frame"
+      ]
+    }
+  },
+  "result": [
+    [
+      "base_laser_link"
+    ],
+    [
+      "high_def_optical_frame"
+    ],
+    [
+      "imu_link"
+    ],
+    [
+      "l_forearm_cam_optical_frame"
+    ],
+    [
+      "l_gripper_motor_accelerometer_link"
+    ],
+    [
+      "laser_tilt_link"
+    ],
+    [
+      "narrow_stereo_gazebo_l_stereo_camera_optical_frame",
+      "narrow_stereo_gazebo_r_stereo_camera_optical_frame",
+      "narrow_stereo_optical_frame"
+    ],
+    [
+      "r_forearm_cam_optical_frame"
+    ],
+    [
+      "r_gripper_motor_accelerometer_link"
+    ],
+    [
+      "wide_stereo_gazebo_l_stereo_camera_optical_frame",
+      "wide_stereo_gazebo_r_stereo_camera_optical_frame",
+      "wide_stereo_optical_frame"
+    ]
+  ]
+}

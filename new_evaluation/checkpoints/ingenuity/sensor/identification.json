@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "robot": "ingenuity",
+  "keyword": "sensor",
+  "stage": "identification",
+  "inputs": [
+    "Body_MHS_TopBlades_v16",
+    "Body_MHS_BottomBlades_v16",
+    "Body_MHS_Leg02_v16",
+    "Body_MHS_Leg01_v16",
+    "Body_MHS_Leg03_v16",
+    "Body_MHS_Leg04_v16",
+    "Frame_MHS_NAVCAM"
+  ],
+  "result": [
+    "Frame_MHS_NAVCAM"
+  ]
+}

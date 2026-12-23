@@ -1,0 +1,1478 @@
+{
+  "version": 1,
+  "robot": "iCub2_5",
+  "keyword": "sensor",
+  "stage": "grouping",
+  "inputs": {
+    "r_lower_leg_skin_53": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_53"
+      ]
+    },
+    "r_forearm_skin_5": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_5"
+      ]
+    },
+    "r_forearm_skin_6": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_6"
+      ]
+    },
+    "l_sole_skin_1": {
+      "type": "FootContactSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_1"
+      ]
+    },
+    "l_arm_ft": {
+      "type": "ForceTorqueSensor",
+      "attachment_point": "l_shoulder_3",
+      "kinematic_chain": [
+        "l_arm_ft"
+      ]
+    },
+    "chest_ems_gyro_eb4": {
+      "type": "IMU",
+      "attachment_point": "chest",
+      "kinematic_chain": [
+        "chest_ems_gyro_eb4"
+      ]
+    },
+    "l_sole_skin_22": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_22"
+      ]
+    },
+    "r_lower_leg_skin_55": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_55"
+      ]
+    },
+    "r_sole_skin_0": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_0"
+      ]
+    },
+    "r_lower_leg_skin_42": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_42"
+      ]
+    },
+    "r_lower_leg_skin_46": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_46"
+      ]
+    },
+    "r_forearm_skin_28": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_28"
+      ]
+    },
+    "l_forearm_skin_22": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_22"
+      ]
+    },
+    "r_forearm_skin_17": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_17"
+      ]
+    },
+    "l_forearm_skin_14": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_14"
+      ]
+    },
+    "l_forearm_skin_10": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_10"
+      ]
+    },
+    "l_sole_skin_9": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_9"
+      ]
+    },
+    "l_foot_ft_gyro_3b13": {
+      "type": "IMU",
+      "attachment_point": "l_ankle_2",
+      "kinematic_chain": [
+        "l_foot_ft_gyro_3b13"
+      ]
+    },
+    "r_upper_leg_back_contact": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_upper_leg",
+      "kinematic_chain": [
+        "r_upper_leg_back_contact"
+      ]
+    },
+    "r_forearm_skin_1": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_1"
+      ]
+    },
+    "l_forearm_skin_16": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_16"
+      ]
+    },
+    "r_lower_leg_skin_41": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_41"
+      ]
+    },
+    "l_forearm_skin_5": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_5"
+      ]
+    },
+    "r_leg_ft": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_hip_3",
+      "kinematic_chain": [
+        "r_leg_ft"
+      ]
+    },
+    "r_sole_skin_10": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_10"
+      ]
+    },
+    "r_forearm_skin_14": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_14"
+      ]
+    },
+    "r_lower_leg_skin_3": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_3"
+      ]
+    },
+    "r_lower_leg_ems_gyro_eb9": {
+      "type": "IMU",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_ems_gyro_eb9"
+      ]
+    },
+    "l_lower_leg_ems_gyro_eb7": {
+      "type": "IMU",
+      "attachment_point": "l_lower_leg",
+      "kinematic_chain": [
+        "l_lower_leg_ems_gyro_eb7"
+      ]
+    },
+    "l_sole_skin_28": {
+      "type": "TactileMatrix",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_28"
+      ]
+    },
+    "l_sole_skin_0": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_0"
+      ]
+    },
+    "l_sole_skin_2": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_2"
+      ]
+    },
+    "l_forearm_skin_13": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_13"
+      ]
+    },
+    "l_upper_leg_ems_gyro_eb10": {
+      "type": "IMU",
+      "attachment_point": "l_upper_leg",
+      "kinematic_chain": [
+        "l_upper_leg_ems_gyro_eb10"
+      ]
+    },
+    "r_lower_leg_skin_36": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_36"
+      ]
+    },
+    "r_upper_leg_ems_gyro_eb11": {
+      "type": "IMU",
+      "attachment_point": "r_upper_leg",
+      "kinematic_chain": [
+        "r_upper_leg_ems_gyro_eb11"
+      ]
+    },
+    "l_forearm_skin_9": {
+      "type": "TactileMatrix",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_9"
+      ]
+    },
+    "r_lower_leg_skin_0": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_0"
+      ]
+    },
+    "l_foot_ft": {
+      "type": "ForceTorqueSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_foot_ft"
+      ]
+    },
+    "l_forearm_skin_19": {
+      "type": "TactileMatrix",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_19"
+      ]
+    },
+    "l_sole_skin_3": {
+      "type": "TactileMatrix",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_3"
+      ]
+    },
+    "r_forearm_skin_0": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_0"
+      ]
+    },
+    "l_sole_skin_18": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_18"
+      ]
+    },
+    "r_forearm_skin_4": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_4"
+      ]
+    },
+    "r_foot_ft": {
+      "type": "ForceTorqueSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_foot_ft"
+      ]
+    },
+    "r_lower_leg_skin_11": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_11"
+      ]
+    },
+    "l_sole_skin_13": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_13"
+      ]
+    },
+    "r_lower_leg_skin_43": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_43"
+      ]
+    },
+    "r_lower_leg_skin_21": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_hip_2",
+      "kinematic_chain": [
+        "r_hip_3",
+        "r_upper_leg",
+        "r_lower_leg",
+        "r_lower_leg_skin_21"
+      ]
+    },
+    "r_sole_skin_19": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_19"
+      ]
+    },
+    "r_forearm_skin_25": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_25"
+      ]
+    },
+    "l_sole_skin_25": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_25"
+      ]
+    },
+    "r_lower_leg_skin_17": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_17"
+      ]
+    },
+    "r_lower_leg_skin_9": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_9"
+      ]
+    },
+    "r_lower_leg_skin_6": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_6"
+      ]
+    },
+    "r_lower_leg_skin_4": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_4"
+      ]
+    },
+    "r_lower_leg_skin_51": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_51"
+      ]
+    },
+    "r_lower_leg_skin_54": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_54"
+      ]
+    },
+    "r_sole_skin_21": {
+      "type": "FootContactSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_21"
+      ]
+    },
+    "r_forearm_skin_16": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_16"
+      ]
+    },
+    "r_arm_ft": {
+      "type": "ForceTorqueSensor",
+      "attachment_point": "r_shoulder_3",
+      "kinematic_chain": [
+        "r_arm_ft"
+      ]
+    },
+    "r_foot_ft_gyro_3b14": {
+      "type": "ForceTorqueSensor",
+      "attachment_point": "r_ankle_2",
+      "kinematic_chain": [
+        "r_foot_ft_gyro_3b14"
+      ]
+    },
+    "r_lower_leg_skin_61": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_61"
+      ]
+    },
+    "l_sole_skin_10": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_10"
+      ]
+    },
+    "l_forearm_skin_28": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_28"
+      ]
+    },
+    "l_sole_skin_11": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_11"
+      ]
+    },
+    "r_lower_leg_skin_16": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_16"
+      ]
+    },
+    "imu_frame": {
+      "type": "IMU",
+      "attachment_point": "head",
+      "kinematic_chain": [
+        "imu_frame"
+      ]
+    },
+    "l_sole_skin_12": {
+      "type": "FootContactSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_12"
+      ]
+    },
+    "r_lower_leg_skin_19": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_19"
+      ]
+    },
+    "r_sole_skin_13": {
+      "type": "FootContactSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_13"
+      ]
+    },
+    "r_forearm_skin_29": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_29"
+      ]
+    },
+    "r_lower_leg_skin_28": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_28"
+      ]
+    },
+    "root_link_ems_gyro_eb5": {
+      "type": "IMU",
+      "attachment_point": "root_link",
+      "kinematic_chain": [
+        "root_link_ems_gyro_eb5"
+      ]
+    },
+    "r_forearm_skin_9": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_9"
+      ]
+    },
+    "r_lower_leg_skin_35": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_35"
+      ]
+    },
+    "l_forearm_skin_17": {
+      "type": "TactileMatrix",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_17"
+      ]
+    },
+    "r_lower_leg_skin_50": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_50"
+      ]
+    },
+    "l_sole_skin_4": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_4"
+      ]
+    },
+    "l_sole_skin_15": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_15"
+      ]
+    },
+    "r_sole_skin_28": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_28"
+      ]
+    },
+    "l_sole_skin_20": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_20"
+      ]
+    },
+    "r_lower_leg_skin_5": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_5"
+      ]
+    },
+    "r_lower_leg_skin_32": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_32"
+      ]
+    },
+    "l_sole_skin_19": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_19"
+      ]
+    },
+    "l_sole_skin_27": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_27"
+      ]
+    },
+    "chest_ems_gyro_eb2": {
+      "type": "IMU",
+      "attachment_point": "chest",
+      "kinematic_chain": [
+        "chest_ems_gyro_eb2"
+      ]
+    },
+    "r_forearm_skin_3": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_3"
+      ]
+    },
+    "r_lower_leg_skin_10": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_10"
+      ]
+    },
+    "r_lower_leg_skin_60": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_60"
+      ]
+    },
+    "r_lower_leg_skin_15": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_15"
+      ]
+    },
+    "l_sole_skin_8": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_8"
+      ]
+    },
+    "r_lower_leg_skin_49": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_49"
+      ]
+    },
+    "r_sole_skin_29": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_29"
+      ]
+    },
+    "r_sole_skin_11": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_11"
+      ]
+    },
+    "l_sole_skin_21": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_21"
+      ]
+    },
+    "r_upper_leg_ft_gyro_3b11": {
+      "type": "ForceTorqueSensor",
+      "attachment_point": "r_hip_2",
+      "kinematic_chain": [
+        "r_upper_leg_ft_gyro_3b11"
+      ]
+    },
+    "l_forearm_skin_12": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "",
+      "kinematic_chain": [
+        "root_link",
+        "torso_1",
+        "torso_2",
+        "chest",
+        "l_shoulder_1",
+        "l_shoulder_2",
+        "l_shoulder_3",
+        "l_upper_arm",
+        "l_elbow_1",
+        "l_forearm",
+        "l_forearm_skin_12"
+      ]
+    },
+    "l_sole_skin_29": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_29"
+      ]
+    },
+    "r_lower_leg_skin_37": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_37"
+      ]
+    },
+    "r_upper_leg_ems_gyro_eb8": {
+      "type": "IMU",
+      "attachment_point": "r_upper_leg",
+      "kinematic_chain": [
+        "r_upper_leg_ems_gyro_eb8"
+      ]
+    },
+    "r_lower_leg_skin_20": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_20"
+      ]
+    },
+    "l_forearm_skin_25": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_25"
+      ]
+    },
+    "r_forearm_skin_15": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_15"
+      ]
+    },
+    "r_lower_leg_skin_31": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_31"
+      ]
+    },
+    "l_forearm_skin_11": {
+      "type": "TactileMatrix",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_11"
+      ]
+    },
+    "r_sole_skin_9": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_9"
+      ]
+    },
+    "r_sole_skin_2": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_2"
+      ]
+    },
+    "r_forearm_skin_10": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_10"
+      ]
+    },
+    "r_forearm_skin_12": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_12"
+      ]
+    },
+    "r_sole_skin_15": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_15"
+      ]
+    },
+    "r_forearm_skin_19": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_19"
+      ]
+    },
+    "r_sole_skin_27": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_27"
+      ]
+    },
+    "l_forearm_skin_0": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_0"
+      ]
+    },
+    "r_forearm_skin_8": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_8"
+      ]
+    },
+    "l_sole_skin_24": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_24"
+      ]
+    },
+    "r_sole_skin_14": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_14"
+      ]
+    },
+    "r_sole_skin_26": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_26"
+      ]
+    },
+    "l_forearm_skin_1": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_1"
+      ]
+    },
+    "l_forearm_skin_24": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_24"
+      ]
+    },
+    "r_sole_skin_22": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_22"
+      ]
+    },
+    "chest_ems_gyro_eb1": {
+      "type": "IMU",
+      "attachment_point": "chest",
+      "kinematic_chain": [
+        "chest_ems_gyro_eb1"
+      ]
+    },
+    "r_forearm_skin_11": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_11"
+      ]
+    },
+    "l_forearm_skin_2": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_2"
+      ]
+    },
+    "l_forearm_skin_29": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_29"
+      ]
+    },
+    "r_forearm_skin_2": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_2"
+      ]
+    },
+    "l_upper_leg_ems_gyro_eb6": {
+      "type": "IMU",
+      "attachment_point": "l_upper_leg",
+      "kinematic_chain": [
+        "l_upper_leg_ems_gyro_eb6"
+      ]
+    },
+    "r_sole_skin_17": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_17"
+      ]
+    },
+    "l_upper_leg_ft_gyro_3b12": {
+      "type": "IMU",
+      "attachment_point": "l_hip_2",
+      "kinematic_chain": [
+        "l_upper_leg_ft_gyro_3b12"
+      ]
+    },
+    "r_lower_leg_skin_52": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_52"
+      ]
+    },
+    "r_lower_leg_skin_47": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_47"
+      ]
+    },
+    "r_sole_skin_1": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_1"
+      ]
+    },
+    "r_sole_skin_8": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_8"
+      ]
+    },
+    "l_sole_skin_14": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_14"
+      ]
+    },
+    "r_sole_skin_3": {
+      "type": "FootContactSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_3"
+      ]
+    },
+    "r_sole_skin_18": {
+      "type": "FootContactSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_18"
+      ]
+    },
+    "r_lower_leg_skin_38": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_38"
+      ]
+    },
+    "r_forearm_skin_7": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_7"
+      ]
+    },
+    "r_lower_leg_skin_29": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_29"
+      ]
+    },
+    "l_forearm_skin_15": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_15"
+      ]
+    },
+    "l_forearm_skin_6": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_6"
+      ]
+    },
+    "l_forearm_skin_7": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_7"
+      ]
+    },
+    "r_sole_skin_12": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_12"
+      ]
+    },
+    "l_sole_skin_17": {
+      "type": "TactileMatrix",
+      "attachment_point": "l_foot",
+      "kinematic_chain": [
+        "l_sole_skin_17"
+      ]
+    },
+    "chest_ems_gyro_eb3": {
+      "type": "IMU",
+      "attachment_point": "chest",
+      "kinematic_chain": [
+        "chest_ems_gyro_eb3"
+      ]
+    },
+    "r_sole_skin_4": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_4"
+      ]
+    },
+    "l_forearm_skin_3": {
+      "type": "TactileMatrix",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_3"
+      ]
+    },
+    "r_forearm_skin_13": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_13"
+      ]
+    },
+    "r_sole_skin_25": {
+      "type": "TactileMatrix",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_25"
+      ]
+    },
+    "r_sole_skin_24": {
+      "type": "FootContactSensor",
+      "attachment_point": "r_foot",
+      "kinematic_chain": [
+        "r_sole_skin_24"
+      ]
+    },
+    "r_lower_leg_skin_14": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_14"
+      ]
+    },
+    "head_imu_0": {
+      "type": "IMU",
+      "attachment_point": "head",
+      "kinematic_chain": [
+        "head_imu_0"
+      ]
+    },
+    "r_arm_ft_imu": {
+      "type": "IMU",
+      "attachment_point": "r_shoulder_3",
+      "kinematic_chain": [
+        "r_arm_ft_imu"
+      ]
+    },
+    "l_arm_ft_imu": {
+      "type": "IMU",
+      "attachment_point": "l_shoulder_3",
+      "kinematic_chain": [
+        "l_arm_ft_imu"
+      ]
+    },
+    "r_lower_leg_skin_56": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_lower_leg",
+      "kinematic_chain": [
+        "r_lower_leg_skin_56"
+      ]
+    },
+    "l_forearm_skin_8": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_8"
+      ]
+    },
+    "r_forearm_skin_24": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_24"
+      ]
+    },
+    "r_forearm_skin_22": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "r_forearm",
+      "kinematic_chain": [
+        "r_forearm_skin_22"
+      ]
+    },
+    "l_forearm_skin_4": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_forearm",
+      "kinematic_chain": [
+        "l_forearm_skin_4"
+      ]
+    },
+    "l_upper_leg_back_contact": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "l_upper_leg",
+      "kinematic_chain": [
+        "l_upper_leg_back_contact"
+      ]
+    },
+    "l_sole_skin_26": {
+      "type": "FootContactSensor",
+      "attachment_point": "l_hip_2",
+      "kinematic_chain": [
+        "l_hip_3",
+        "l_upper_leg",
+        "l_lower_leg",
+        "l_ankle_1",
+        "l_ankle_2",
+        "l_foot",
+        "l_sole_skin_26"
+      ]
+    },
+    "r_sole_skin_20": {
+      "type": "FootContactSensor",
+      "attachment_point": "r_hip_2",
+      "kinematic_chain": [
+        "r_hip_3",
+        "r_upper_leg",
+        "r_lower_leg",
+        "r_ankle_1",
+        "r_ankle_2",
+        "r_foot",
+        "r_sole_skin_20"
+      ]
+    },
+    "l_leg_ft": {
+      "type": "FootContactSensor",
+      "attachment_point": "l_hip_2",
+      "kinematic_chain": [
+        "l_hip_3",
+        "l_leg_ft"
+      ]
+    }
+  },
+  "result": [
+    [
+      "chest_ems_gyro_eb1",
+      "chest_ems_gyro_eb2",
+      "chest_ems_gyro_eb3",
+      "chest_ems_gyro_eb4"
+    ],
+    [
+      "head_imu_0"
+    ],
+    [
+      "imu_frame"
+    ],
+    [
+      "l_arm_ft",
+      "l_arm_ft_imu"
+    ],
+    [
+      "l_foot_ft"
+    ],
+    [
+      "l_foot_ft_gyro_3b13"
+    ],
+    [
+      "l_forearm_skin_0",
+      "l_forearm_skin_1",
+      "l_forearm_skin_10",
+      "l_forearm_skin_11",
+      "l_forearm_skin_13",
+      "l_forearm_skin_14",
+      "l_forearm_skin_15",
+      "l_forearm_skin_16",
+      "l_forearm_skin_17",
+      "l_forearm_skin_19",
+      "l_forearm_skin_2",
+      "l_forearm_skin_22",
+      "l_forearm_skin_24",
+      "l_forearm_skin_25",
+      "l_forearm_skin_28",
+      "l_forearm_skin_29",
+      "l_forearm_skin_3",
+      "l_forearm_skin_4",
+      "l_forearm_skin_5",
+      "l_forearm_skin_6",
+      "l_forearm_skin_7",
+      "l_forearm_skin_8",
+      "l_forearm_skin_9"
+    ],
+    [
+      "l_forearm_skin_12"
+    ],
+    [
+      "l_leg_ft"
+    ],
+    [
+      "l_lower_leg_ems_gyro_eb7"
+    ],
+    [
+      "l_sole_skin_0",
+      "l_sole_skin_10",
+      "l_sole_skin_11",
+      "l_sole_skin_13",
+      "l_sole_skin_14",
+      "l_sole_skin_15",
+      "l_sole_skin_17",
+      "l_sole_skin_18",
+      "l_sole_skin_19",
+      "l_sole_skin_2",
+      "l_sole_skin_20",
+      "l_sole_skin_21",
+      "l_sole_skin_22",
+      "l_sole_skin_24",
+      "l_sole_skin_25",
+      "l_sole_skin_27",
+      "l_sole_skin_28",
+      "l_sole_skin_29",
+      "l_sole_skin_3",
+      "l_sole_skin_4",
+      "l_sole_skin_8",
+      "l_sole_skin_9"
+    ],
+    [
+      "l_sole_skin_1",
+      "l_sole_skin_12"
+    ],
+    [
+      "l_sole_skin_26"
+    ],
+    [
+      "l_upper_leg_back_contact"
+    ],
+    [
+      "l_upper_leg_ems_gyro_eb10"
+    ],
+    [
+      "l_upper_leg_ems_gyro_eb6"
+    ],
+    [
+      "l_upper_leg_ft_gyro_3b12"
+    ],
+    [
+      "r_arm_ft"
+    ],
+    [
+      "r_arm_ft_imu"
+    ],
+    [
+      "r_foot_ft"
+    ],
+    [
+      "r_foot_ft_gyro_3b14"
+    ],
+    [
+      "r_forearm_skin_0",
+      "r_forearm_skin_1",
+      "r_forearm_skin_10",
+      "r_forearm_skin_11",
+      "r_forearm_skin_12",
+      "r_forearm_skin_13",
+      "r_forearm_skin_14",
+      "r_forearm_skin_15",
+      "r_forearm_skin_16",
+      "r_forearm_skin_17",
+      "r_forearm_skin_19",
+      "r_forearm_skin_2",
+      "r_forearm_skin_22",
+      "r_forearm_skin_24",
+      "r_forearm_skin_25",
+      "r_forearm_skin_28",
+      "r_forearm_skin_29",
+      "r_forearm_skin_3",
+      "r_forearm_skin_4",
+      "r_forearm_skin_5",
+      "r_forearm_skin_6",
+      "r_forearm_skin_7",
+      "r_forearm_skin_8",
+      "r_forearm_skin_9"
+    ],
+    [
+      "r_leg_ft"
+    ],
+    [
+      "r_lower_leg_ems_gyro_eb9"
+    ],
+    [
+      "r_lower_leg_skin_0"
+    ],
+    [
+      "r_lower_leg_skin_10"
+    ],
+    [
+      "r_lower_leg_skin_11"
+    ],
+    [
+      "r_lower_leg_skin_14"
+    ],
+    [
+      "r_lower_leg_skin_15"
+    ],
+    [
+      "r_lower_leg_skin_16"
+    ],
+    [
+      "r_lower_leg_skin_17"
+    ],
+    [
+      "r_lower_leg_skin_19"
+    ],
+    [
+      "r_lower_leg_skin_20"
+    ],
+    [
+      "r_lower_leg_skin_21"
+    ],
+    [
+      "r_lower_leg_skin_28"
+    ],
+    [
+      "r_lower_leg_skin_29"
+    ],
+    [
+      "r_lower_leg_skin_3"
+    ],
+    [
+      "r_lower_leg_skin_31"
+    ],
+    [
+      "r_lower_leg_skin_32"
+    ],
+    [
+      "r_lower_leg_skin_35"
+    ],
+    [
+      "r_lower_leg_skin_36"
+    ],
+    [
+      "r_lower_leg_skin_37"
+    ],
+    [
+      "r_lower_leg_skin_38"
+    ],
+    [
+      "r_lower_leg_skin_4"
+    ],
+    [
+      "r_lower_leg_skin_41"
+    ],
+    [
+      "r_lower_leg_skin_42"
+    ],
+    [
+      "r_lower_leg_skin_43"
+    ],
+    [
+      "r_lower_leg_skin_46"
+    ],
+    [
+      "r_lower_leg_skin_47"
+    ],
+    [
+      "r_lower_leg_skin_49"
+    ],
+    [
+      "r_lower_leg_skin_5"
+    ],
+    [
+      "r_lower_leg_skin_50"
+    ],
+    [
+      "r_lower_leg_skin_51"
+    ],
+    [
+      "r_lower_leg_skin_52"
+    ],
+    [
+      "r_lower_leg_skin_53"
+    ],
+    [
+      "r_lower_leg_skin_54"
+    ],
+    [
+      "r_lower_leg_skin_55"
+    ],
+    [
+      "r_lower_leg_skin_56"
+    ],
+    [
+      "r_lower_leg_skin_6"
+    ],
+    [
+      "r_lower_leg_skin_60"
+    ],
+    [
+      "r_lower_leg_skin_61"
+    ],
+    [
+      "r_lower_leg_skin_9"
+    ],
+    [
+      "r_sole_skin_0",
+      "r_sole_skin_1",
+      "r_sole_skin_10",
+      "r_sole_skin_11",
+      "r_sole_skin_12",
+      "r_sole_skin_13",
+      "r_sole_skin_14",
+      "r_sole_skin_15",
+      "r_sole_skin_17",
+      "r_sole_skin_18",
+      "r_sole_skin_19",
+      "r_sole_skin_2",
+      "r_sole_skin_21",
+      "r_sole_skin_22",
+      "r_sole_skin_24",
+      "r_sole_skin_25",
+      "r_sole_skin_26",
+      "r_sole_skin_27",
+      "r_sole_skin_28",
+      "r_sole_skin_29",
+      "r_sole_skin_3",
+      "r_sole_skin_4",
+      "r_sole_skin_8",
+      "r_sole_skin_9"
+    ],
+    [
+      "r_sole_skin_20"
+    ],
+    [
+      "r_upper_leg_back_contact"
+    ],
+    [
+      "r_upper_leg_ems_gyro_eb11"
+    ],
+    [
+      "r_upper_leg_ems_gyro_eb8"
+    ],
+    [
+      "r_upper_leg_ft_gyro_3b11"
+    ],
+    [
+      "root_link_ems_gyro_eb5"
+    ]
+  ]
+}

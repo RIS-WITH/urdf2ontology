@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "robot": "ingenuity",
+  "keyword": "sensor",
+  "stage": "attachment_root",
+  "inputs": {
+    "Frame_MHS_NAVCAM": [
+      "root",
+      "MHS_MainBody_v16:fixed",
+      "Body_MHS_MainBody_v16",
+      "Frame_MHS_NAVCAM"
+    ]
+  },
+  "result": {
+    "Frame_MHS_NAVCAM": "Body_MHS_MainBody_v16"
+  }
+}

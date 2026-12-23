@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "robot": "rbvogui_plus",
+  "keyword": "sensor",
+  "stage": "grouping",
+  "inputs": {
+    "rear_rgbd_camera_color_optical_frame": {
+      "type": "RGBDCamera",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "rear_rgbd_camera_base_link",
+        "rear_rgbd_camera_link",
+        "rear_rgbd_camera_color_frame",
+        "rear_rgbd_camera_color_optical_frame"
+      ]
+    },
+    "front_laser_link": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "front_laser_base_link",
+        "front_laser_link"
+      ]
+    },
+    "front_rgbd_camera_depth_optical_frame": {
+      "type": "RGBDCamera",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "front_rgbd_camera_base_link",
+        "front_rgbd_camera_link",
+        "front_rgbd_camera_depth_frame",
+        "front_rgbd_camera_depth_optical_frame"
+      ]
+    },
+    "imu_link": {
+      "type": "IMU",
+      "attachment_point": "chassis_link",
+      "kinematic_chain": [
+        "imu_base_link",
+        "imu_link"
+      ]
+    },
+    "rear_laser_link": {
+      "type": "LaserRangeFinder",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "rear_laser_base_link",
+        "rear_laser_link"
+      ]
+    },
+    "front_rgbd_camera_color_optical_frame": {
+      "type": "RGBDCamera",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "front_rgbd_camera_base_link",
+        "front_rgbd_camera_link",
+        "front_rgbd_camera_color_frame",
+        "front_rgbd_camera_color_optical_frame"
+      ]
+    },
+    "front_rgbd_camera_infra2_optical_frame": {
+      "type": "Camera",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "front_rgbd_camera_base_link",
+        "front_rgbd_camera_link",
+        "front_rgbd_camera_infra2_frame",
+        "front_rgbd_camera_infra2_optical_frame"
+      ]
+    },
+    "rear_rgbd_camera_depth_optical_frame": {
+      "type": "RGBDCamera",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "rear_rgbd_camera_base_link",
+        "rear_rgbd_camera_link",
+        "rear_rgbd_camera_depth_frame",
+        "rear_rgbd_camera_depth_optical_frame"
+      ]
+    },
+    "arm_ft_frame": {
+      "type": "ForceTorqueSensor",
+      "attachment_point": "arm_wrist_3_link",
+      "kinematic_chain": [
+        "arm_ft_frame"
+      ]
+    },
+    "front_rgbd_camera_infra1_optical_frame": {
+      "type": "RGBDCamera",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "front_rgbd_camera_base_link",
+        "front_rgbd_camera_link",
+        "front_rgbd_camera_infra1_frame",
+        "front_rgbd_camera_infra1_optical_frame"
+      ]
+    },
+    "rear_rgbd_camera_infra1_optical_frame": {
+      "type": "RGBDCamera",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "rear_rgbd_camera_base_link",
+        "rear_rgbd_camera_link",
+        "rear_rgbd_camera_infra1_frame",
+        "rear_rgbd_camera_infra1_optical_frame"
+      ]
+    },
+    "base_docking_contact": {
+      "type": "ContactAndTactileSensor",
+      "attachment_point": "chassis_link",
+      "kinematic_chain": [
+        "base_docking_contact"
+      ]
+    },
+    "rear_rgbd_camera_infra2_optical_frame": {
+      "type": "RGBDCamera",
+      "attachment_point": "base_link",
+      "kinematic_chain": [
+        "rear_rgbd_camera_base_link",
+        "rear_rgbd_camera_link",
+        "rear_rgbd_camera_infra2_frame",
+        "rear_rgbd_camera_infra2_optical_frame"
+      ]
+    }
+  },
+  "result": [
+    [
+      "arm_ft_frame"
+    ],
+    [
+      "base_docking_contact"
+    ],
+    [
+      "front_laser_link"
+    ],
+    [
+      "front_rgbd_camera_color_optical_frame",
+      "front_rgbd_camera_depth_optical_frame",
+      "front_rgbd_camera_infra1_optical_frame",
+      "front_rgbd_camera_infra2_optical_frame"
+    ],
+    [
+      "imu_link"
+    ],
+    [
+      "rear_laser_link"
+    ],
+    [
+      "rear_rgbd_camera_color_optical_frame",
+      "rear_rgbd_camera_depth_optical_frame",
+      "rear_rgbd_camera_infra1_optical_frame",
+      "rear_rgbd_camera_infra2_optical_frame"
+    ]
+  ]
+}

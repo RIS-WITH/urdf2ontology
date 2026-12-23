@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "robot": "tiago_pro",
+  "keyword": "sensor",
+  "stage": "classification",
+  "inputs": {
+    "gripper_right_fingertip_right_link": [
+      "gripper_right_base_link",
+      "gripper_right_base_finger_right_joint:fixed",
+      "gripper_right_base_finger_right_link",
+      "gripper_right_inner_finger_right_joint:revolute",
+      "gripper_right_inner_finger_right_link",
+      "gripper_right_fingertip_right_joint:revolute",
+      "gripper_right_fingertip_right_link"
+    ],
+    "eye_right_link": [
+      "eye_right_link"
+    ],
+    "base_rear_laser_link": [
+      "base_rear_laser_link"
+    ],
+    "virtual_base_laser_link": [
+      "virtual_base_laser_link"
+    ],
+    "gripper_left_fingertip_left_link": [
+      "gripper_left_base_link",
+      "gripper_left_base_finger_left_joint:fixed",
+      "gripper_left_base_finger_left_link",
+      "gripper_left_inner_finger_left_joint:revolute",
+      "gripper_left_inner_finger_left_link",
+      "gripper_left_fingertip_left_joint:revolute",
+      "gripper_left_fingertip_left_link"
+    ],
+    "head_front_camera_color_eye_frame": [
+      "head_front_camera_bottom_screw_frame",
+      "head_front_camera_link_joint:fixed",
+      "head_front_camera_link",
+      "color_eye_joint:fixed",
+      "head_front_camera_color_eye_frame"
+    ],
+    "base_front_laser_link": [
+      "base_front_laser_link"
+    ],
+    "eye_left_link": [
+      "eye_left_link"
+    ],
+    "gripper_right_fingertip_left_link": [
+      "gripper_right_base_link",
+      "gripper_right_base_finger_left_joint:fixed",
+      "gripper_right_base_finger_left_link",
+      "gripper_right_inner_finger_left_joint:revolute",
+      "gripper_right_inner_finger_left_link",
+      "gripper_right_fingertip_left_joint:revolute",
+      "gripper_right_fingertip_left_link"
+    ],
+    "base_imu_link": [
+      "base_imu_link"
+    ],
+    "gripper_left_fingertip_right_link": [
+      "gripper_left_base_link",
+      "gripper_left_base_finger_right_joint:fixed",
+      "gripper_left_base_finger_right_link",
+      "gripper_left_inner_finger_right_joint:revolute",
+      "gripper_left_inner_finger_right_link",
+      "gripper_left_fingertip_right_joint:revolute",
+      "gripper_left_fingertip_right_link"
+    ],
+    "base_antenna_left_link": [
+      "base_antenna_left_link"
+    ],
+    "base_antenna_right_link": [
+      "base_antenna_right_link"
+    ]
+  },
+  "result": {
+    "gripper_right_fingertip_right_link": "ContactAndTactileSensor",
+    "eye_right_link": "VisualSensor",
+    "base_rear_laser_link": "LaserRangeFinder",
+    "virtual_base_laser_link": "LaserRangeFinder",
+    "gripper_left_fingertip_left_link": "ContactAndTactileSensor",
+    "head_front_camera_color_eye_frame": "MonocularCamera",
+    "base_front_laser_link": "LaserRangeFinder",
+    "eye_left_link": "VisualSensor",
+    "gripper_right_fingertip_left_link": "Sensor",
+    "base_imu_link": "IMU",
+    "gripper_left_fingertip_right_link": "ContactAndTactileSensor",
+    "base_antenna_left_link": "Sensor",
+    "base_antenna_right_link": "Sensor"
+  }
+}

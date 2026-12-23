@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "robot": "solo",
+  "keyword": "sensor",
+  "stage": "identification",
+  "inputs": [
+    "FL_FOOT",
+    "FR_FOOT",
+    "HL_FOOT",
+    "HR_FOOT"
+  ],
+  "result": []
+}

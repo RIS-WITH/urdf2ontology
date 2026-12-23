@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "robot": "pepper",
+  "keyword": "sensor",
+  "stage": "classification",
+  "inputs": {
+    "ImuBaseAccelerometer_frame": [
+      "ImuBaseAccelerometer_frame"
+    ],
+    "LHandTouchBack_frame": [
+      "LHandTouchBack_frame"
+    ],
+    "ChestButton_frame": [
+      "ChestButton_frame"
+    ],
+    "SurroundingLeftLaser_frame": [
+      "SurroundingLeftLaser_frame"
+    ],
+    "RHandTouchBack_frame": [
+      "RHandTouchBack_frame"
+    ],
+    "SurroundingFrontLaser_frame": [
+      "SurroundingFrontLaser_frame"
+    ],
+    "CameraTop_optical_frame": [
+      "CameraTop_frame",
+      "CameraTop_optical_frame_fixedjoint:fixed",
+      "CameraTop_optical_frame"
+    ],
+    "BumperFL_frame": [
+      "BumperFL_frame"
+    ],
+    "ShovelLaser_frame": [
+      "ShovelLaser_frame"
+    ],
+    "HeadTouchFront_frame": [
+      "HeadTouchFront_frame"
+    ],
+    "SurroundingRightLaser_device_frame": [
+      "SurroundingRightLaser_device_frame"
+    ],
+    "VerticalRightLaser_frame": [
+      "VerticalRightLaser_frame"
+    ],
+    "VerticalLeftLaser_frame": [
+      "VerticalLeftLaser_frame"
+    ],
+    "SonarFront_frame": [
+      "SonarFront_frame"
+    ],
+    "ImuTorsoGyrometer_frame": [
+      "ImuTorsoGyrometer_frame"
+    ],
+    "CameraDepth_optical_frame": [
+      "CameraDepth_frame",
+      "CameraDepth_optical_frame_fixedjoint:fixed",
+      "CameraDepth_optical_frame"
+    ],
+    "HeadTouchRear_frame": [
+      "HeadTouchRear_frame"
+    ],
+    "HeadTouchMiddle_frame": [
+      "HeadTouchMiddle_frame"
+    ],
+    "BumperB_frame": [
+      "BumperB_frame"
+    ],
+    "SurroundingRightLaser_frame": [
+      "SurroundingRightLaser_frame"
+    ],
+    "SurroundingFrontLaser_device_frame": [
+      "SurroundingFrontLaser_device_frame"
+    ],
+    "BumperFR_frame": [
+      "BumperFR_frame"
+    ],
+    "SurroundingLeftLaser_device_frame": [
+      "SurroundingLeftLaser_device_frame"
+    ],
+    "CameraBottom_optical_frame": [
+      "CameraBottom_frame",
+      "CameraBottom_optical_frame_fixedjoint:fixed",
+      "CameraBottom_optical_frame"
+    ],
+    "ImuTorsoAccelerometer_frame": [
+      "ImuTorsoAccelerometer_frame"
+    ],
+    "SonarBack_frame": [
+      "SonarBack_frame"
+    ]
+  },
+  "result": {
+    "ImuBaseAccelerometer_frame": "IMU",
+    "LHandTouchBack_frame": "ContactAndTactileSensor",
+    "ChestButton_frame": "ContactAndTactileSensor",
+    "SurroundingLeftLaser_frame": "LaserRangeFinder",
+    "RHandTouchBack_frame": "ContactAndTactileSensor",
+    "SurroundingFrontLaser_frame": "LaserRangeFinder",
+    "CameraTop_optical_frame": "Camera",
+    "BumperFL_frame": "BumperSensor",
+    "ShovelLaser_frame": "LaserRangeFinder",
+    "HeadTouchFront_frame": "ContactAndTactileSensor",
+    "SurroundingRightLaser_device_frame": "LaserRangeFinder",
+    "VerticalRightLaser_frame": "LaserRangeFinder",
+    "VerticalLeftLaser_frame": "LaserRangeFinder",
+    "SonarFront_frame": "AcousticSensor",
+    "ImuTorsoGyrometer_frame": "IMU",
+    "CameraDepth_optical_frame": "Camera",
+    "HeadTouchRear_frame": "ContactAndTactileSensor",
+    "HeadTouchMiddle_frame": "ContactAndTactileSensor",
+    "BumperB_frame": "BumperSensor",
+    "SurroundingRightLaser_frame": "LaserRangeFinder",
+    "SurroundingFrontLaser_device_frame": "LaserRangeFinder",
+    "BumperFR_frame": "BumperSensor",
+    "SurroundingLeftLaser_device_frame": "LaserRangeFinder",
+    "CameraBottom_optical_frame": "Camera",
+    "ImuTorsoAccelerometer_frame": "IMU",
+    "SonarBack_frame": "AcousticSensor"
+  }
+}
